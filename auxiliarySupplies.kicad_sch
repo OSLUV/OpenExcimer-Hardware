@@ -2259,7 +2259,7 @@
 		)
 		(uuid "f7e1d62d-a049-4262-a419-86fabe5d9317")
 	)
-	(hierarchical_label "3V3"
+	(hierarchical_label "+3V3"
 		(shape passive)
 		(at 224.79 93.98 0)
 		(effects
@@ -2281,7 +2281,7 @@
 		)
 		(uuid "4942294f-82e2-4203-95c2-32b28f3fa76e")
 	)
-	(hierarchical_label "15V"
+	(hierarchical_label "+15V"
 		(shape passive)
 		(at 154.94 86.36 90)
 		(effects

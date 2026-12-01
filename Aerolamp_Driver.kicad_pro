@@ -82,10 +82,6 @@
           ""
         ],
         [
-          "unconnected_items|153437500|87450000|F.Cu|4|cdacafdc-67b8-4d10-8f8a-6ed23a974b7b|bad106c4-8403-486c-8053-dfeefa0dfb7f",
-          ""
-        ],
-        [
           "unconnected_items|192500000|90500000|F.Cu|4|d7c39f5e-6d9c-4edc-8d02-cab40c5c659a|47c26849-5e1c-4af3-abad-04a00160752c",
           ""
         ]
@@ -100,7 +96,7 @@
         "copper_edge_clearance": "error",
         "copper_sliver": "warning",
         "courtyards_overlap": "ignore",
-        "creepage": "error",
+        "creepage": "ignore",
         "diff_pair_gap_out_of_range": "error",
         "diff_pair_uncoupled_length_too_long": "error",
         "drill_out_of_range": "ignore",
@@ -117,7 +113,7 @@
         "invalid_outline": "error",
         "isolated_copper": "warning",
         "item_on_disabled_layer": "error",
-        "items_not_allowed": "ignore",
+        "items_not_allowed": "warning",
         "length_out_of_range": "error",
         "lib_footprint_issues": "warning",
         "lib_footprint_mismatch": "warning",
@@ -133,9 +129,9 @@
         "padstack": "warning",
         "pth_inside_courtyard": "ignore",
         "shorting_items": "error",
-        "silk_edge_clearance": "warning",
-        "silk_over_copper": "warning",
-        "silk_overlap": "warning",
+        "silk_edge_clearance": "ignore",
+        "silk_over_copper": "ignore",
+        "silk_overlap": "ignore",
         "skew_out_of_range": "error",
         "solder_mask_bridge": "error",
         "starved_thermal": "ignore",
@@ -191,6 +187,7 @@
         {
           "td_allow_use_two_tracks": true,
           "td_curve_segcount": 0,
+          "td_enabled": false,
           "td_height_ratio": 1.0,
           "td_length_ratio": 0.5,
           "td_maxheight": 2.0,
@@ -202,6 +199,7 @@
         {
           "td_allow_use_two_tracks": true,
           "td_curve_segcount": 0,
+          "td_enabled": false,
           "td_height_ratio": 1.0,
           "td_length_ratio": 0.5,
           "td_maxheight": 2.0,
@@ -213,6 +211,7 @@
         {
           "td_allow_use_two_tracks": true,
           "td_curve_segcount": 0,
+          "td_enabled": false,
           "td_height_ratio": 1.0,
           "td_length_ratio": 0.5,
           "td_maxheight": 2.0,
@@ -488,24 +487,25 @@
       "global_label_dangling": "warning",
       "ground_pin_not_ground": "warning",
       "hier_label_mismatch": "error",
-      "isolated_pin_label": "warning",
+      "isolated_pin_label": "error",
       "label_dangling": "error",
       "label_multiple_wires": "warning",
-      "lib_symbol_issues": "warning",
-      "lib_symbol_mismatch": "warning",
+      "lib_symbol_issues": "ignore",
+      "lib_symbol_mismatch": "ignore",
       "missing_bidi_pin": "warning",
       "missing_input_pin": "warning",
       "missing_power_pin": "error",
       "missing_unit": "warning",
       "multiple_net_names": "warning",
       "net_not_bus_member": "warning",
-      "no_connect_connected": "warning",
-      "no_connect_dangling": "warning",
+      "no_connect_connected": "error",
+      "no_connect_dangling": "error",
       "pin_not_connected": "error",
-      "pin_not_driven": "warning",
+      "pin_not_driven": "ignore",
       "pin_to_pin": "error",
-      "power_pin_not_driven": "warning",
+      "power_pin_not_driven": "ignore",
       "same_local_global_label": "warning",
+      "same_local_global_power": "warning",
       "similar_label_and_power": "warning",
       "similar_labels": "warning",
       "similar_power": "warning",
@@ -593,30 +593,9 @@
     "meta": {
       "version": 5
     },
-    "net_colors": null,
+    "net_colors": {},
     "netclass_assignments": {
-      "/Lamp_HV": [
-        "HV_Lamp"
-      ],
-      "/excimerDriver/EARTH": [
-        "MAINS_preFuse"
-      ],
-      "/excimerDriver/lampDriver/HV_Drain": [
-        "HV_Drain"
-      ],
-      "/excimerDriver/lampDriver/HV_Drain_div": [
-        "HV_Drain_div"
-      ],
-      "/excimerDriver/lampDriver/HV_Drain_div2": [
-        "HV_Drain_div2"
-      ],
-      "/excimerDriver/lampDriver/HV_Lamp": [
-        "HV_Lamp"
-      ],
-      "/excimerDriver/lampDriver/HV_Lamp{slash}2": [
-        "HV_Lamp/2"
-      ],
-      "/excimerDriver/lampDriver/Lamp_HV": [
+      "/HV_Lamp": [
         "HV_Lamp"
       ],
       "/lampDriver/HV_Drain": [
@@ -625,59 +604,8 @@
       "/lampDriver/HV_Drain_div": [
         "HV_Drain_div"
       ],
-      "/lampDriver/HV_Drain_div2": [
-        "HV_Drain_div2"
-      ],
-      "/lampDriver/HV_Lamp": [
-        "HV_Lamp"
-      ],
-      "/lampDriver/HV_Lamp{slash}2": [
+      "unconnected-(L101-Pad12)": [
         "HV_Lamp/2"
-      ],
-      "/offlineConverter/Drain": [
-        "Off_HV"
-      ],
-      "/offlineConverter/GNDS_rect": [
-        "MAINS"
-      ],
-      "/offlineConverter/L": [
-        "MAINS_preFuse"
-      ],
-      "/offlineConverter/L_Fuse": [
-        "MAINS"
-      ],
-      "/offlineConverter/N": [
-        "MAINS_preFuse"
-      ],
-      "/offlineConverter/N_NTC": [
-        "MAINS"
-      ],
-      "/offlineConverter/PDC_CM": [
-        "MAINS"
-      ],
-      "/offlineConverter/PDC_Rect": [
-        "MAINS"
-      ],
-      "Earth": [
-        "MAINS_preFuse"
-      ],
-      "Net-(C9-Pad2)": [
-        "Off_HV"
-      ],
-      "Net-(D2-K)": [
-        "Off_HV"
-      ],
-      "Net-(R10-Pad1)": [
-        "Off_HV"
-      ],
-      "Net-(R7-Pad2)": [
-        "Off_HV"
-      ],
-      "PDC": [
-        "Off_HV"
-      ],
-      "unconnected-(L104-NC-Pad2)": [
-        "Off_HV"
       ]
     },
     "netclass_patterns": [
@@ -876,7 +804,7 @@
           "group_by": false,
           "label": "Manufacturer",
           "name": "Manufacturer",
-          "show": false
+          "show": true
         },
         {
           "group_by": false,
@@ -918,7 +846,7 @@
           "group_by": false,
           "label": "Mouser Part Number",
           "name": "Mouser Part Number",
-          "show": false
+          "show": true
         },
         {
           "group_by": false,
@@ -1080,7 +1008,7 @@
           "group_by": false,
           "label": "Manufacturer ",
           "name": "Manufacturer ",
-          "show": false
+          "show": true
         },
         {
           "group_by": false,
@@ -1094,7 +1022,7 @@
       "include_excluded_from_bom": true,
       "name": "",
       "sort_asc": true,
-      "sort_field": "Reference"
+      "sort_field": "Manufacturer_Part_Number"
     },
     "bus_aliases": {},
     "connection_grid_size": 50.0,
