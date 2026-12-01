@@ -7200,40 +7200,6 @@
 	(netclass_flag ""
 		(length 2.54)
 		(shape round)
-		(at 147.32 63.5 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "0df9e70c-93b0-4fe2-9225-c0d446715576")
-		(property "Netzklasse" "HV_Drain_div2"
-			(at 154.94 67.564 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Component Class" ""
-			(at 201.93 -139.7 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(italic yes)
-				)
-			)
-		)
-	)
-	(netclass_flag ""
-		(length 2.54)
-		(shape round)
 		(at 147.32 55.88 270)
 		(effects
 			(font

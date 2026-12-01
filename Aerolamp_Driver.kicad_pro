@@ -76,7 +76,20 @@
           "width": 0.0
         }
       ],
-      "drc_exclusions": [],
+      "drc_exclusions": [
+        [
+          "unconnected_items|107000000|118500000|F.Cu|4|afd031f9-c257-46a4-a53c-514c99a7d942|30ec3e05-4bc8-410e-92a9-e1820a3d61ec",
+          ""
+        ],
+        [
+          "unconnected_items|153437500|87450000|F.Cu|4|cdacafdc-67b8-4d10-8f8a-6ed23a974b7b|bad106c4-8403-486c-8053-dfeefa0dfb7f",
+          ""
+        ],
+        [
+          "unconnected_items|192500000|90500000|F.Cu|4|d7c39f5e-6d9c-4edc-8d02-cab40c5c659a|47c26849-5e1c-4af3-abad-04a00160752c",
+          ""
+        ]
+      ],
       "meta": {
         "version": 2
       },
@@ -489,9 +502,9 @@
       "no_connect_connected": "warning",
       "no_connect_dangling": "warning",
       "pin_not_connected": "error",
-      "pin_not_driven": "error",
-      "pin_to_pin": "warning",
-      "power_pin_not_driven": "error",
+      "pin_not_driven": "warning",
+      "pin_to_pin": "error",
+      "power_pin_not_driven": "warning",
       "same_local_global_label": "warning",
       "similar_label_and_power": "warning",
       "similar_labels": "warning",
@@ -694,7 +707,7 @@
       "method": 0,
       "sort_order": 0
     },
-    "bom_export_filename": "\\Aerolamp_Powersupply_Bom.csv",
+    "bom_export_filename": "BOM\\BOM_Ripple_Anzeiger.csv",
     "bom_fmt_presets": [],
     "bom_fmt_settings": {
       "field_delimiter": ",",

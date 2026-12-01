@@ -198,7 +198,7 @@
         "output_filename": "${PROJECTNAME}_pick_and_place.csv",
         "side": "both",
         "single_file": true,
-        "smd_only": false,
+        "smd_only": true,
         "units": "mm",
         "use_drill_place_file_origin": true,
         "variant": ""
