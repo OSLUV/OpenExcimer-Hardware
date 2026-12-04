@@ -17381,7 +17381,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Library:Hansmann__CONN_B2P5-VH_JST_eaa1bd78bf"
+		(property "Footprint" "Library:CONN_B2P5-VH_JST"
 			(at 270.51 63.5 0)
 			(hide yes)
 			(show_name no)
@@ -17537,7 +17537,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" "B2P5-VH "
+		(property "Manufacturer_Part_Number" "B2P5-VH"
 			(at 270.51 63.5 0)
 			(hide yes)
 			(show_name no)
