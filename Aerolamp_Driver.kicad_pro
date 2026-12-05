@@ -78,11 +78,11 @@
       ],
       "drc_exclusions": [
         [
-          "unconnected_items|107000000|118500000|F.Cu|4|afd031f9-c257-46a4-a53c-514c99a7d942|30ec3e05-4bc8-410e-92a9-e1820a3d61ec",
+          "unconnected_items|107000000|115500000|F.Cu|4|35e7a40d-930e-4fab-9850-1b8dc660ff5d|23b89a35-22c7-4de0-9465-1b7509cec74e",
           ""
         ],
         [
-          "unconnected_items|192500000|90500000|F.Cu|4|d7c39f5e-6d9c-4edc-8d02-cab40c5c659a|47c26849-5e1c-4af3-abad-04a00160752c",
+          "unconnected_items|192500000|114500000|F.Cu|4|7132f8cb-8742-4b7e-912f-7260a1284c71|486e4a9f-699b-460e-9735-d7592fb5fad9",
           ""
         ]
       ],
@@ -696,7 +696,7 @@
           "group_by": false,
           "label": "Datasheet",
           "name": "Datasheet",
-          "show": true
+          "show": false
         },
         {
           "group_by": false,
@@ -726,12 +726,6 @@
           "group_by": false,
           "label": "DF (%)",
           "name": "DF (%)",
-          "show": false
-        },
-        {
-          "group_by": false,
-          "label": "Description_1",
-          "name": "Description_1",
           "show": false
         },
         {
@@ -814,14 +808,8 @@
         },
         {
           "group_by": false,
-          "label": "Manufacturer_Name",
-          "name": "Manufacturer_Name",
-          "show": false
-        },
-        {
-          "group_by": false,
-          "label": "Manufacturer_Part_Number",
-          "name": "Manufacturer_Part_Number",
+          "label": "manufacturer_part_number",
+          "name": "manufacturer_part_number",
           "show": true
         },
         {
@@ -846,24 +834,12 @@
           "group_by": false,
           "label": "Mouser Part Number",
           "name": "Mouser Part Number",
-          "show": true
-        },
-        {
-          "group_by": false,
-          "label": "Mouser Price/Stock",
-          "name": "Mouser Price/Stock",
           "show": false
         },
         {
           "group_by": false,
           "label": "Operating Temperature",
           "name": "Operating Temperature",
-          "show": false
-        },
-        {
-          "group_by": false,
-          "label": "Part Number",
-          "name": "Part Number",
           "show": false
         },
         {
@@ -997,24 +973,6 @@
           "label": "#",
           "name": "${ITEM_NUMBER}",
           "show": false
-        },
-        {
-          "group_by": false,
-          "label": "Manufacturer Part Number",
-          "name": "Manufacturer Part Number",
-          "show": false
-        },
-        {
-          "group_by": false,
-          "label": "Manufacturer ",
-          "name": "Manufacturer ",
-          "show": true
-        },
-        {
-          "group_by": false,
-          "label": "LCSC Part Number",
-          "name": "LCSC Part Number",
-          "show": false
         }
       ],
       "filter_string": "",
@@ -1022,7 +980,7 @@
       "include_excluded_from_bom": true,
       "name": "",
       "sort_asc": true,
-      "sort_field": "Manufacturer_Part_Number"
+      "sort_field": "Reference"
     },
     "bus_aliases": {},
     "connection_grid_size": 50.0,

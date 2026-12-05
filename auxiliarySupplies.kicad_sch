@@ -2412,7 +2412,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" "MLZ2012N100LT000 "
+		(property "manufacturer_part_number" "MLZ2012N100LT000"
 			(at 124.46 91.44 90)
 			(hide yes)
 			(show_name no)
@@ -2684,32 +2684,8 @@
 				(justify left top)
 			)
 		)
-		(property "Mouser Price/Stock" "https://www.mouser.co.uk/ProductDetail/Texas-Instruments/LP2985-33DBVR?qs=paYhMW8qfiswyUdMjD%2FxlQ%3D%3D"
-			(at 201.93 686.36 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
 		(property "Manufacturer" "Texas Instruments"
 			(at 201.93 786.36 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Manufacturer Part Number" "LP2985-33DBVR"
-			(at 201.93 886.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2841,7 +2817,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" "LP2985-33DBVR "
+		(property "manufacturer_part_number" "LP2985-33DBVR"
 			(at 170.18 91.44 0)
 			(hide yes)
 			(show_name no)
@@ -3073,7 +3049,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" "XL-1608UGC-04 "
+		(property "manufacturer_part_number" "XL-1608UGC-04"
 			(at 240.03 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -3443,7 +3419,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" "CL10B104KC8NNNC "
+		(property "manufacturer_part_number" "CL10B104KC8NNNC"
 			(at 69.85 93.98 0)
 			(hide yes)
 			(show_name no)
@@ -3656,7 +3632,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" "CC0805KKX7R9BB105"
+		(property "manufacturer_part_number" "CC0805KKX7R9BB105"
 			(at 60.96 97.79 0)
 			(hide yes)
 			(show_name no)
@@ -3947,7 +3923,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" "CL10B103KC8NNNC "
+		(property "manufacturer_part_number" "CL10B103KC8NNNC"
 			(at 209.55 96.52 0)
 			(hide yes)
 			(show_name no)
@@ -4159,7 +4135,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" "RC0603FR-071K5L "
+		(property "manufacturer_part_number" "RC0603FR-071K5L"
 			(at 229.87 86.36 90)
 			(hide yes)
 			(show_name no)
@@ -4372,7 +4348,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" "CL10B104KC8NNNC "
+		(property "manufacturer_part_number" "CL10B104KC8NNNC"
 			(at 113.03 85.09 0)
 			(hide yes)
 			(show_name no)
@@ -4586,7 +4562,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" "CL32B106KBJNNNE "
+		(property "manufacturer_part_number" "CL32B106KBJNNNE"
 			(at 133.35 95.25 0)
 			(hide yes)
 			(show_name no)
@@ -4702,32 +4678,8 @@
 				(justify left top)
 			)
 		)
-		(property "Mouser Price/Stock" "https://www.mouser.co.uk/ProductDetail/Diodes-Incorporated/AP63300WU-7?qs=bZr6mbWTK5nNNXnHDcrFZg%3D%3D"
-			(at 104.14 683.82 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
 		(property "Manufacturer" "Diodes Incorporated"
 			(at 104.14 783.82 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Manufacturer Part Number" "AP63300WU-7"
-			(at 104.14 883.82 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4859,7 +4811,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" "AP63300WU-7 "
+		(property "manufacturer_part_number" "AP63300WU-7"
 			(at 82.55 88.9 0)
 			(hide yes)
 			(show_name no)
@@ -5084,7 +5036,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" "CL10B104KC8NNNC "
+		(property "manufacturer_part_number" "CL10B104KC8NNNC"
 			(at 161.29 96.52 0)
 			(hide yes)
 			(show_name no)
@@ -5297,7 +5249,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" "CC0805KKX7R7BB106"
+		(property "manufacturer_part_number" "CC0805KKX7R7BB106"
 			(at 222.25 97.79 0)
 			(hide yes)
 			(show_name no)
@@ -5510,7 +5462,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" "CL10B104KC8NNNC "
+		(property "manufacturer_part_number" "CL10B104KC8NNNC"
 			(at 139.7 95.25 0)
 			(hide yes)
 			(show_name no)
@@ -5721,7 +5673,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" "RC0603FR-0710ML "
+		(property "manufacturer_part_number" "RC0603FR-0710ML"
 			(at 86.36 68.58 90)
 			(hide yes)
 			(show_name no)
@@ -5935,7 +5887,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" "RC0603FR-0710KL "
+		(property "manufacturer_part_number" "RC0603FR-0710KL"
 			(at 71.12 80.01 0)
 			(hide yes)
 			(show_name no)
@@ -6146,7 +6098,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" "RC0603FR-07220KL "
+		(property "manufacturer_part_number" "RC0603FR-07220KL"
 			(at 86.36 76.2 90)
 			(hide yes)
 			(show_name no)

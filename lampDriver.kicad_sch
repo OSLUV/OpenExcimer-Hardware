@@ -7439,7 +7439,7 @@
 		(exclude_from_sim no)
 		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(uuid "0128f38f-765b-44ba-a843-fb5d108dca5d")
 		(property "Reference" "TP10"
@@ -7895,7 +7895,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" "RL1206FR-070R22L "
+		(property "manufacturer_part_number" "RL1206FR-070R22L"
 			(at 123.19 101.6 0)
 			(hide yes)
 			(show_name no)
@@ -8108,7 +8108,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" "CL32B106KBJNNNE "
+		(property "manufacturer_part_number" "CL32B106KBJNNNE"
 			(at 71.12 41.91 0)
 			(hide yes)
 			(show_name no)
@@ -8321,7 +8321,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" "CL10C101JC8NNNC "
+		(property "manufacturer_part_number" "CL10C101JC8NNNC"
 			(at 35.56 87.63 0)
 			(hide yes)
 			(show_name no)
@@ -8369,7 +8369,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "10p 1% 500V 1206"
+		(property "Value" "10p 1% 1000V 1206"
 			(at 139.446 60.706 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8490,18 +8490,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "KEMET"
-			(at 142.24 59.69 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer Part Number" "C1206C100FCGACTU"
+		(property "Manufacturer" ""
 			(at 142.24 59.69 0)
 			(hide yes)
 			(show_name no)
@@ -8556,7 +8545,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" "CC1206JKNPOCBN100 "
+		(property "manufacturer_part_number" "GRM31A5C3A100FW01D"
 			(at 142.24 59.69 0)
 			(hide yes)
 			(show_name no)
@@ -8779,17 +8768,6 @@
 				)
 			)
 		)
-		(property "Manufacturer Part Number" "TLV3542IDGKR"
-			(at 245.11 97.79 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "H (mm)" ""
 			(at 245.11 97.79 0)
 			(hide yes)
@@ -8834,7 +8812,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" "TLV3542IDGKR"
+		(property "manufacturer_part_number" "TLV3542IDGKR"
 			(at 245.11 97.79 0)
 			(hide yes)
 			(show_name no)
@@ -9220,7 +9198,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" "RT0603BRD1310KL"
+		(property "manufacturer_part_number" "RT0603BRD1310KL"
 			(at 158.75 74.93 0)
 			(hide yes)
 			(show_name no)
@@ -9268,7 +9246,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "10p 1% 500V 1206"
+		(property "Value" "10p 1% 1000V 1206"
 			(at 139.446 53.086 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9389,18 +9367,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "KEMET"
-			(at 142.24 52.07 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer Part Number" "C1206C100FCGACTU"
+		(property "Manufacturer" ""
 			(at 142.24 52.07 0)
 			(hide yes)
 			(show_name no)
@@ -9455,7 +9422,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" "CC1206JKNPOCBN100 "
+		(property "manufacturer_part_number" "GRM31A5C3A100FW01D"
 			(at 142.24 52.07 0)
 			(hide yes)
 			(show_name no)
@@ -9635,17 +9602,6 @@
 				)
 			)
 		)
-		(property "Manufacturer Part Number" "MMA02040C1800FB300"
-			(at 185.42 50.8 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "H (mm)" ""
 			(at 185.42 50.8 90)
 			(hide yes)
@@ -9690,7 +9646,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" "MMA02040C1800FB300 "
+		(property "manufacturer_part_number" "MMA02040C1800FB300"
 			(at 185.42 50.8 90)
 			(hide yes)
 			(show_name no)
@@ -9728,7 +9684,7 @@
 		(dnp no)
 		(uuid "174449f0-2ac2-4641-9063-c1b99344967a")
 		(property "Reference" "C52"
-			(at 201.422 51.308 0)
+			(at 203.2 51.054 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9739,7 +9695,7 @@
 			)
 		)
 		(property "Value" "47n"
-			(at 198.12 54.102 0)
+			(at 203.454 52.832 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9903,7 +9859,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" "CL10B473KC8WPNC "
+		(property "manufacturer_part_number" "CL10B473KC8WPNC"
 			(at 209.55 50.8 0)
 			(hide yes)
 			(show_name no)
@@ -9937,7 +9893,7 @@
 		(exclude_from_sim no)
 		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(uuid "1883f529-da4a-49f2-8ff4-8354e3c1aa9b")
 		(property "Reference" "TP11"
@@ -10217,7 +10173,7 @@
 		(dnp no)
 		(uuid "19e46212-e1f3-472e-93df-fc78b1bef76c")
 		(property "Reference" "R82"
-			(at 259.08 93.218 90)
+			(at 259.08 93.472 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10227,7 +10183,7 @@
 			)
 		)
 		(property "Value" "10k"
-			(at 260.604 95.25 90)
+			(at 259.08 95.504 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10390,7 +10346,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" "RC0603FR-0710KL "
+		(property "manufacturer_part_number" "RC0603FR-0710KL"
 			(at 259.08 97.79 90)
 			(hide yes)
 			(show_name no)
@@ -10506,32 +10462,8 @@
 				(justify left top)
 			)
 		)
-		(property "Mouser Price/Stock" "https://www.mouser.co.uk/ProductDetail/Diodes-Incorporated/DCX114EU-7-F?qs=FWY5TENB76K1Fe%2F9QqOVGw%3D%3D"
-			(at 74.93 770.18 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
 		(property "Manufacturer" "Diodes Incorporated"
 			(at 74.93 870.18 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Manufacturer Part Number" "DCX114EU-7-F"
-			(at 74.93 970.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10663,7 +10595,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" "DCX114EU-7-F "
+		(property "manufacturer_part_number" "DCX114EU-7-F"
 			(at 50.8 175.26 0)
 			(hide yes)
 			(show_name no)
@@ -10889,7 +10821,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" "BAT54JFILM "
+		(property "manufacturer_part_number" "BAT54JFILM"
 			(at 86.36 104.14 90)
 			(hide yes)
 			(show_name no)
@@ -10925,10 +10857,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "1c4974cd-da14-4fdf-b99f-d9e3db619cf1")
 		(property "Reference" "R76"
-			(at 220.98 93.98 90)
+			(at 220.98 96.266 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10938,7 +10869,7 @@
 			)
 		)
 		(property "Value" "33R"
-			(at 220.98 96.52 90)
+			(at 220.98 98.044 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11101,7 +11032,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" "RC0603FR-0733RL "
+		(property "manufacturer_part_number" "RC0603FR-0733RL"
 			(at 220.98 100.33 90)
 			(hide yes)
 			(show_name no)
@@ -11358,17 +11289,6 @@
 				)
 			)
 		)
-		(property "Manufacturer Part Number" "LM2901BIPWR"
-			(at 69.85 152.4 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "H (mm)" ""
 			(at 69.85 152.4 0)
 			(hide yes)
@@ -11413,7 +11333,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" "LM2901PWR "
+		(property "manufacturer_part_number" "LM2901BIPWR"
 			(at 69.85 152.4 0)
 			(hide yes)
 			(show_name no)
@@ -11754,17 +11674,6 @@
 				)
 			)
 		)
-		(property "Manufacturer Part Number" "TLV3542IDGKR"
-			(at 245.11 97.79 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "H (mm)" ""
 			(at 245.11 97.79 0)
 			(hide yes)
@@ -11809,7 +11718,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" "TLV3542IDGKR"
+		(property "manufacturer_part_number" "TLV3542IDGKR"
 			(at 245.11 97.79 0)
 			(hide yes)
 			(show_name no)
@@ -11943,32 +11852,8 @@
 				(justify left top)
 			)
 		)
-		(property "Mouser Price/Stock" "https://www.mouser.co.uk/ProductDetail/Diodes-Incorporated/DCX114EU-7-F?qs=FWY5TENB76K1Fe%2F9QqOVGw%3D%3D"
-			(at 124.46 756.21 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
 		(property "Manufacturer" "Diodes Incorporated"
 			(at 124.46 856.21 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Manufacturer Part Number" "DCX114EU-7-F"
-			(at 124.46 956.21 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12100,7 +11985,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" "DCX114EU-7-F "
+		(property "manufacturer_part_number" "DCX114EU-7-F"
 			(at 100.33 161.29 0)
 			(hide yes)
 			(show_name no)
@@ -12161,7 +12046,7 @@
 			)
 		)
 		(property "Value" "10µ X7R 1210 50V"
-			(at 27.686 35.56 0)
+			(at 22.606 42.164 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12325,7 +12210,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" "CL32B106KBJNNNE "
+		(property "manufacturer_part_number" "CL32B106KBJNNNE"
 			(at 44.45 41.91 0)
 			(hide yes)
 			(show_name no)
@@ -12580,17 +12465,6 @@
 				)
 			)
 		)
-		(property "Manufacturer Part Number" "LM2901BIPWR"
-			(at 240.03 44.45 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "H (mm)" ""
 			(at 240.03 44.45 0)
 			(hide yes)
@@ -12635,7 +12509,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" "LM2901PWR "
+		(property "manufacturer_part_number" "LM2901BIPWR"
 			(at 240.03 44.45 0)
 			(hide yes)
 			(show_name no)
@@ -12884,7 +12758,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" "RC0603FR-075K6L "
+		(property "manufacturer_part_number" "RC0603FR-075K6L"
 			(at 74.93 111.76 0)
 			(hide yes)
 			(show_name no)
@@ -13011,17 +12885,6 @@
 		)
 		(property "Match Code" "WE-LQ"
 			(at 115.57 30.48 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Part Number" "744045008"
-			(at 115.57 33.02 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13250,7 +13113,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" "744045008 "
+		(property "manufacturer_part_number" "744045008"
 			(at 63.5 38.1 0)
 			(hide yes)
 			(show_name no)
@@ -13288,7 +13151,7 @@
 		(dnp no)
 		(uuid "335337fb-15ce-47a1-aa22-2842920c72b8")
 		(property "Reference" "R80"
-			(at 238.76 70.104 90)
+			(at 237.998 68.326 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13298,7 +13161,7 @@
 			)
 		)
 		(property "Value" "15k"
-			(at 236.728 70.104 90)
+			(at 237.998 70.104 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13461,7 +13324,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" "RC0603FR-1315KL"
+		(property "manufacturer_part_number" "RC0603FR-1315KL"
 			(at 241.3 69.85 90)
 			(hide yes)
 			(show_name no)
@@ -13578,17 +13441,6 @@
 			)
 		)
 		(property "DF (%)" ""
-			(at 104.14 29.21 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description_1" ""
 			(at 104.14 29.21 0)
 			(hide yes)
 			(show_name no)
@@ -13764,28 +13616,6 @@
 				)
 			)
 		)
-		(property "LCSC Part Number" ""
-			(at 104.14 29.21 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer_Part_Number" " DE1E3RA472MJ4BN01F "
-			(at 104.14 29.21 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "L (µH)" ""
 			(at 104.14 29.21 0)
 			(hide yes)
@@ -13842,6 +13672,17 @@
 			)
 		)
 		(property "W (mm)" ""
+			(at 104.14 29.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "manufacturer_part_number" "DE1E3RA472MJ4BN01F"
 			(at 104.14 29.21 0)
 			(hide yes)
 			(show_name no)
@@ -14053,7 +13894,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" "RC0603FR-071KL "
+		(property "manufacturer_part_number" "RC0603FR-071KL"
 			(at 224.79 46.99 90)
 			(hide yes)
 			(show_name no)
@@ -14171,32 +14012,8 @@
 				(justify left top)
 			)
 		)
-		(property "Mouser Price/Stock" "https://www.mouser.co.uk/ProductDetail/Infineon-Technologies/1ED44175N01BXTSA1?qs=xZ%2FP%252Ba9zWqY991sK4YONgQ%3D%3D"
-			(at 95.25 676.2 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
 		(property "Manufacturer" "Infineon"
 			(at 95.25 776.2 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Manufacturer Part Number" "1ED44175N01BXTSA1"
-			(at 95.25 876.2 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14328,7 +14145,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" "1ED44175N01B "
+		(property "manufacturer_part_number" "1ED44175N01B"
 			(at 68.58 81.28 0)
 			(hide yes)
 			(show_name no)
@@ -14532,7 +14349,7 @@
 		(dnp no)
 		(uuid "40a0ce06-a9ca-4d10-b40c-0ef7d71edc36")
 		(property "Reference" "R53"
-			(at 22.86 65.024 90)
+			(at 22.352 63.5 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -14542,7 +14359,7 @@
 			)
 		)
 		(property "Value" "2k2"
-			(at 27.94 66.04 90)
+			(at 22.352 65.278 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -14705,7 +14522,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" "AC0603FR-072K2L "
+		(property "manufacturer_part_number" "AC0603FR-072K2L"
 			(at 25.4 64.77 90)
 			(hide yes)
 			(show_name no)
@@ -14919,7 +14736,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" "RC0603FR-0718KL "
+		(property "manufacturer_part_number" "RC0603FR-0718KL"
 			(at 110.49 60.96 0)
 			(hide yes)
 			(show_name no)
@@ -14953,7 +14770,7 @@
 		(exclude_from_sim no)
 		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(uuid "4702a999-89c0-4adc-a380-d4721f1eb5ab")
 		(property "Reference" "TP13"
@@ -15230,7 +15047,7 @@
 		(exclude_from_sim no)
 		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(uuid "4886907b-1964-4bcb-9018-8ae2ea7ef9ee")
 		(property "Reference" "TP9"
@@ -15521,17 +15338,6 @@
 				)
 			)
 		)
-		(property "Description_1" ""
-			(at 111.76 29.21 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "Fl (mm)" ""
 			(at 111.76 29.21 0)
 			(hide yes)
@@ -15697,28 +15503,6 @@
 				)
 			)
 		)
-		(property "LCSC Part Number" ""
-			(at 111.76 29.21 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer_Part_Number" " DE1E3RA472MJ4BN01F "
-			(at 111.76 29.21 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "L (µH)" ""
 			(at 111.76 29.21 0)
 			(hide yes)
@@ -15785,6 +15569,17 @@
 				)
 			)
 		)
+		(property "manufacturer_part_number" "DE1E3RA472MJ4BN01F"
+			(at 111.76 29.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "19094bbc-6d30-451b-a8b9-c143c3f9b192")
 		)
@@ -15823,7 +15618,7 @@
 			)
 		)
 		(property "Value" "100n"
-			(at 81.28 146.304 0)
+			(at 82.55 150.114 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -15987,7 +15782,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" "CL10B104KC8NNNC "
+		(property "manufacturer_part_number" "CL10B104KC8NNNC"
 			(at 80.01 149.86 0)
 			(hide yes)
 			(show_name no)
@@ -16103,7 +15898,7 @@
 		(dnp no)
 		(uuid "4d623ade-cb31-4050-a872-e61c129b74a6")
 		(property "Reference" "R56"
-			(at 26.67 153.924 90)
+			(at 32.512 152.654 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -16113,7 +15908,7 @@
 			)
 		)
 		(property "Value" "3k3"
-			(at 31.75 154.94 90)
+			(at 32.512 154.686 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -16276,7 +16071,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" "RC0603FR-073K3L "
+		(property "manufacturer_part_number" "RC0603FR-073K3L"
 			(at 29.21 153.67 90)
 			(hide yes)
 			(show_name no)
@@ -16314,7 +16109,7 @@
 		(dnp no)
 		(uuid "4dc5142d-a63b-4e76-b8f9-dfc594734d8a")
 		(property "Reference" "R52"
-			(at 20.066 58.674 90)
+			(at 20.32 55.626 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -16325,7 +16120,7 @@
 			)
 		)
 		(property "Value" "10k"
-			(at 22.606 60.452 90)
+			(at 20.574 57.404 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -16489,7 +16284,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" "RC0603FR-0710KL "
+		(property "manufacturer_part_number" "RC0603FR-0710KL"
 			(at 25.4 57.15 90)
 			(hide yes)
 			(show_name no)
@@ -16779,7 +16574,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" "RL1206FR-070R22L "
+		(property "manufacturer_part_number" "RL1206FR-070R22L"
 			(at 127 101.6 0)
 			(hide yes)
 			(show_name no)
@@ -16828,7 +16623,7 @@
 			)
 		)
 		(property "Value" "1n5 1% C0G"
-			(at 151.384 77.216 0)
+			(at 150.876 75.184 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -16992,7 +16787,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" "CC0603FRNPO9BN152"
+		(property "manufacturer_part_number" "CC0603FRNPO9BN152"
 			(at 153.67 74.93 0)
 			(hide yes)
 			(show_name no)
@@ -17104,7 +16899,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(uuid "5b99d929-dd92-4a3f-85ca-02a46553a537")
 		(property "Reference" "R81"
 			(at 243.84 70.104 90)
@@ -17482,7 +17277,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" "RC0603FR-07100KL "
+		(property "manufacturer_part_number" "RC0603FR-07100KL"
 			(at 54.61 92.71 0)
 			(hide yes)
 			(show_name no)
@@ -17771,7 +17566,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" "RC0603FR-071KL "
+		(property "manufacturer_part_number" "RC0603FR-071KL"
 			(at 104.14 107.95 90)
 			(hide yes)
 			(show_name no)
@@ -17887,7 +17682,7 @@
 		(dnp no)
 		(uuid "643f4735-b81f-48ac-a4ab-4b59e340002b")
 		(property "Reference" "IC1"
-			(at 199.39 110.49 0)
+			(at 198.374 95.25 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -17897,7 +17692,7 @@
 			)
 		)
 		(property "Value" "TLV3542IDGKR"
-			(at 199.39 107.95 0)
+			(at 203.2 105.664 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -18071,17 +17866,6 @@
 				)
 			)
 		)
-		(property "Manufacturer Part Number" "TLV3542IDGKR"
-			(at 199.39 100.33 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "H (mm)" ""
 			(at 199.39 100.33 0)
 			(hide yes)
@@ -18126,7 +17910,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" "TLV3542IDGKR"
+		(property "manufacturer_part_number" "TLV3542IDGKR"
 			(at 199.39 100.33 0)
 			(hide yes)
 			(show_name no)
@@ -18357,7 +18141,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" "CL32B106KBJNNNE "
+		(property "manufacturer_part_number" "CL32B106KBJNNNE"
 			(at 76.2 41.91 0)
 			(hide yes)
 			(show_name no)
@@ -18395,7 +18179,7 @@
 		(dnp no)
 		(uuid "64e41c0e-c84a-40bc-b9af-579f3a94d292")
 		(property "Reference" "C54"
-			(at 250.698 87.376 0)
+			(at 250.444 86.36 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -18406,7 +18190,7 @@
 			)
 		)
 		(property "Value" "100n"
-			(at 257.81 90.932 90)
+			(at 250.444 88.138 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -18570,7 +18354,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" "CL10B104KC8NNNC "
+		(property "manufacturer_part_number" "CL10B104KC8NNNC"
 			(at 250.19 90.17 0)
 			(hide yes)
 			(show_name no)
@@ -18839,7 +18623,7 @@
 		(dnp no)
 		(uuid "6ee5adcd-8b57-491d-a7f4-ca1c98c22402")
 		(property "Reference" "D18"
-			(at 98.806 147.32 90)
+			(at 107.442 143.002 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -18850,7 +18634,7 @@
 			)
 		)
 		(property "Value" "BAT54J"
-			(at 99.314 144.78 90)
+			(at 110.49 145.034 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -19014,7 +18798,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" "BAT54JFILM "
+		(property "manufacturer_part_number" "BAT54JFILM"
 			(at 101.6 143.51 90)
 			(hide yes)
 			(show_name no)
@@ -19063,7 +18847,7 @@
 			)
 		)
 		(property "Value" "+3V3"
-			(at 244.856 56.388 0)
+			(at 244.348 55.88 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -19302,7 +19086,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" "FK 274 MI 247 V "
+		(property "manufacturer_part_number" "FK 274 MI 247 V"
 			(at 135.89 88.9 0)
 			(hide yes)
 			(show_name no)
@@ -19510,7 +19294,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" "RC0603FR-0710KL "
+		(property "manufacturer_part_number" "RC0603FR-0710KL"
 			(at 201.93 76.2 90)
 			(hide yes)
 			(show_name no)
@@ -19756,17 +19540,6 @@
 				)
 			)
 		)
-		(property "Manufacturer Part Number" "B59721A0080A062"
-			(at 110.49 68.58 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "Manufacturer" "TDK"
 			(at 110.49 68.58 0)
 			(hide yes)
@@ -19822,7 +19595,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" "B59721A0080A062 "
+		(property "manufacturer_part_number" "B59721A0080A062"
 			(at 110.49 68.58 0)
 			(hide yes)
 			(show_name no)
@@ -19858,10 +19631,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "7bc8fa41-018d-42c1-8237-ce3c0b5d7b44")
 		(property "Reference" "C102"
-			(at 54.61 39.7509 0)
+			(at 53.594 40.132 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -19872,7 +19644,7 @@
 			)
 		)
 		(property "Value" "330µ 35V"
-			(at 54.61 42.2909 0)
+			(at 53.594 42.418 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -20036,7 +19808,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" "35ZLJ330M8X20 "
+		(property "manufacturer_part_number" "35ZLJ330M8X20"
 			(at 50.8 41.91 0)
 			(hide yes)
 			(show_name no)
@@ -20249,7 +20021,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" "CL10B104KC8NNNC "
+		(property "manufacturer_part_number" "CL10B104KC8NNNC"
 			(at 39.37 69.85 0)
 			(hide yes)
 			(show_name no)
@@ -20429,17 +20201,6 @@
 				)
 			)
 		)
-		(property "Manufacturer Part Number" "IMZC120R078M2H"
-			(at 124.46 86.36 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "H (mm)" ""
 			(at 124.46 86.36 0)
 			(hide yes)
@@ -20484,7 +20245,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" "IMZC120R078M2HXKSA1 "
+		(property "manufacturer_part_number" "IMZC120R078M2HXKSA1"
 			(at 124.46 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -20526,10 +20287,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "839ca9e4-3b16-4715-be11-8c183b85adec")
 		(property "Reference" "R79"
-			(at 243.84 60.9599 0)
+			(at 242.57 60.452 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -20540,7 +20300,7 @@
 			)
 		)
 		(property "Value" "10k"
-			(at 243.84 63.4999 0)
+			(at 242.57 62.484 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -20704,7 +20464,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" "RC0603FR-0710KL "
+		(property "manufacturer_part_number" "RC0603FR-0710KL"
 			(at 241.3 62.23 0)
 			(hide yes)
 			(show_name no)
@@ -20994,7 +20754,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" "CL10C101JC8NNNC "
+		(property "manufacturer_part_number" "CL10C101JC8NNNC"
 			(at 99.06 111.76 0)
 			(hide yes)
 			(show_name no)
@@ -21206,7 +20966,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" "BAT54JFILM "
+		(property "manufacturer_part_number" "BAT54JFILM"
 			(at 205.74 46.99 0)
 			(hide yes)
 			(show_name no)
@@ -21321,7 +21081,7 @@
 		(dnp no)
 		(uuid "8f239823-3877-40b0-a81f-b990043a906c")
 		(property "Reference" "R58"
-			(at 54.61 148.59 90)
+			(at 53.594 152.908 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -21331,7 +21091,7 @@
 			)
 		)
 		(property "Value" "10k"
-			(at 56.134 151.13 90)
+			(at 53.594 157.226 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -21494,7 +21254,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" "RC0603FR-0710KL "
+		(property "manufacturer_part_number" "RC0603FR-0710KL"
 			(at 54.61 154.94 90)
 			(hide yes)
 			(show_name no)
@@ -21528,7 +21288,7 @@
 		(exclude_from_sim no)
 		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(uuid "8f439b80-8aac-4822-9415-751a5d6d9b6f")
 		(property "Reference" "TP8"
@@ -21888,42 +21648,6 @@
 				(justify left top)
 			)
 		)
-		(property "Mouser Price/Stock" "https://www.mouser.co.uk/ProductDetail/Bourns/TC33X-2-103E?qs=fmZCN1JtwVHu68GrI%2FXOWQ%3D%3D"
-			(at 92.71 716.84 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Manufacturer_Name" "Bourns"
-			(at 92.71 816.84 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Manufacturer_Part_Number" "TC33X-2-103E"
-			(at 92.71 916.84 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
 		(property "Arrow Part Number" ""
 			(at 68.58 121.92 0)
 			(hide yes)
@@ -22035,6 +21759,28 @@
 			)
 		)
 		(property "W (mm)" ""
+			(at 68.58 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "manufacturer_part_number" "TC33X-2-103E"
+			(at 68.58 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Bourns"
 			(at 68.58 121.92 0)
 			(hide yes)
 			(show_name no)
@@ -22311,42 +22057,6 @@
 				(justify left top)
 			)
 		)
-		(property "Mouser Price/Stock" "https://www.mouser.co.uk/ProductDetail/EPCOS-TDK/B66359B1013T001?qs=w5o0Loj0u7PJX8yNctw%252B%252Bw%3D%3D"
-			(at 181.61 630.48 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Manufacturer_Name" "TDK"
-			(at 181.61 730.48 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Manufacturer_Part_Number" "OSLUV_ETD29"
-			(at 181.61 830.48 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
 		(property "Arrow Part Number" ""
 			(at 162.56 35.56 0)
 			(hide yes)
@@ -22458,6 +22168,28 @@
 			)
 		)
 		(property "W (mm)" ""
+			(at 162.56 35.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "manufacturer_part_number" "OSLUV_ETD29"
+			(at 162.56 35.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "TDK"
 			(at 162.56 35.56 0)
 			(hide yes)
 			(show_name no)
@@ -22757,7 +22489,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" "CL10B104KC8NNNC "
+		(property "manufacturer_part_number" "CL10B104KC8NNNC"
 			(at 71.12 72.39 0)
 			(hide yes)
 			(show_name no)
@@ -23124,7 +22856,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" "RC0805FR-07150RL "
+		(property "manufacturer_part_number" "RC0805FR-07150RL"
 			(at 105.41 83.82 90)
 			(hide yes)
 			(show_name no)
@@ -23336,7 +23068,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" "BAT54JFILM "
+		(property "manufacturer_part_number" "BAT54JFILM"
 			(at 95.25 83.82 0)
 			(hide yes)
 			(show_name no)
@@ -23547,7 +23279,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" "RC0603FR-073K3L "
+		(property "manufacturer_part_number" "RC0603FR-073K3L"
 			(at 198.12 46.99 90)
 			(hide yes)
 			(show_name no)
@@ -23838,7 +23570,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" "RC0603FR-071KL "
+		(property "manufacturer_part_number" "RC0603FR-071KL"
 			(at 100.33 171.45 0)
 			(hide yes)
 			(show_name no)
@@ -23876,7 +23608,7 @@
 		(dnp no)
 		(uuid "b27846e0-adc6-4bfb-928c-ad98cf666432")
 		(property "Reference" "R78"
-			(at 223.774 115.062 0)
+			(at 220.726 103.886 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -23887,7 +23619,7 @@
 			)
 		)
 		(property "Value" "10Meg"
-			(at 222.758 117.602 0)
+			(at 218.44 105.664 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -24051,7 +23783,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" "RC0603FR-0710ML "
+		(property "manufacturer_part_number" "RC0603FR-0710ML"
 			(at 226.06 104.14 0)
 			(hide yes)
 			(show_name no)
@@ -24229,17 +23961,6 @@
 				)
 			)
 		)
-		(property "Manufacturer Part Number" "LM2901BIPWR"
-			(at 69.85 152.4 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "H (mm)" ""
 			(at 69.85 152.4 0)
 			(hide yes)
@@ -24284,7 +24005,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" "LM2901PWR "
+		(property "manufacturer_part_number" "LM2901BIPWR"
 			(at 69.85 152.4 0)
 			(hide yes)
 			(show_name no)
@@ -24500,17 +24221,6 @@
 				)
 			)
 		)
-		(property "Manufacturer Part Number" "KTR18EZPF1004 "
-			(at 147.32 59.69 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "H (mm)" ""
 			(at 147.32 59.69 0)
 			(hide yes)
@@ -24555,7 +24265,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" "KTR18EZPF1004 "
+		(property "manufacturer_part_number" "KTR18EZPF1004"
 			(at 147.32 59.69 0)
 			(hide yes)
 			(show_name no)
@@ -24768,7 +24478,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" "BAT54JFILM "
+		(property "manufacturer_part_number" "BAT54JFILM"
 			(at 218.44 43.18 90)
 			(hide yes)
 			(show_name no)
@@ -24801,8 +24511,8 @@
 		(body_style 1)
 		(exclude_from_sim no)
 		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
+		(on_board no)
+		(in_pos_files no)
 		(dnp no)
 		(uuid "bc3fa2db-54cd-4d4c-8a68-545eb54b55f9")
 		(property "Reference" "M2"
@@ -24904,7 +24614,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" "KU-CG20 "
+		(property "manufacturer_part_number" "KU-CG20"
 			(at 132.08 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -25014,7 +24724,7 @@
 		(dnp no)
 		(uuid "c3b75364-aace-48d1-839f-d30d69664aa4")
 		(property "Reference" "C55"
-			(at 269.24 100.3299 0)
+			(at 267.97 101.346 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -25025,7 +24735,7 @@
 			)
 		)
 		(property "Value" "1u"
-			(at 268.732 103.632 0)
+			(at 268.224 103.124 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -25189,7 +24899,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" "CL10B105KB8NQNC "
+		(property "manufacturer_part_number" "CL10B105KB8NQNC"
 			(at 265.43 101.6 0)
 			(hide yes)
 			(show_name no)
@@ -25478,7 +25188,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" "BAT54JFILM "
+		(property "manufacturer_part_number" "BAT54JFILM"
 			(at 210.82 100.33 0)
 			(hide yes)
 			(show_name no)
@@ -25736,17 +25446,6 @@
 				)
 			)
 		)
-		(property "Manufacturer Part Number" "KTR18EZPF1004 "
-			(at 147.32 52.07 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "H (mm)" ""
 			(at 147.32 52.07 0)
 			(hide yes)
@@ -25791,7 +25490,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" "KTR18EZPF1004 "
+		(property "manufacturer_part_number" "KTR18EZPF1004"
 			(at 147.32 52.07 0)
 			(hide yes)
 			(show_name no)
@@ -25905,10 +25604,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "cf703502-d053-4291-b515-1038532f76cc")
 		(property "Reference" "IC2"
-			(at 260.35 58.42 0)
+			(at 260.35 64.008 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -25918,7 +25616,7 @@
 			)
 		)
 		(property "Value" "LM2901"
-			(at 260.35 60.96 0)
+			(at 261.874 73.152 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -26048,17 +25746,6 @@
 				)
 			)
 		)
-		(property "Manufacturer Part Number" "LM2901BIPWR"
-			(at 260.35 68.58 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "H (mm)" ""
 			(at 260.35 68.58 0)
 			(hide yes)
@@ -26103,7 +25790,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" "LM2901PWR "
+		(property "manufacturer_part_number" "LM2901BIPWR"
 			(at 260.35 68.58 0)
 			(hide yes)
 			(show_name no)
@@ -26353,7 +26040,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" "RC0603FR-0710KL "
+		(property "manufacturer_part_number" "RC0603FR-0710KL"
 			(at 201.93 68.58 0)
 			(hide yes)
 			(show_name no)
@@ -26467,10 +26154,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "d88042d4-54c2-4580-b82d-a268c7b71987")
 		(property "Reference" "R55"
-			(at 31.75 144.7799 0)
+			(at 30.48 144.78 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -26481,7 +26167,7 @@
 			)
 		)
 		(property "Value" "10k"
-			(at 31.75 147.3199 0)
+			(at 30.48 147.32 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -26645,7 +26331,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" "RC0603FR-0710KL "
+		(property "manufacturer_part_number" "RC0603FR-0710KL"
 			(at 29.21 146.05 0)
 			(hide yes)
 			(show_name no)
@@ -26858,7 +26544,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" "CL32B106KBJNNNE "
+		(property "manufacturer_part_number" "CL32B106KBJNNNE"
 			(at 81.28 41.91 0)
 			(hide yes)
 			(show_name no)
@@ -27036,17 +26722,6 @@
 				)
 			)
 		)
-		(property "Manufacturer Part Number" "LM2901BIPWR"
-			(at 48.26 63.5 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "H (mm)" ""
 			(at 48.26 63.5 0)
 			(hide yes)
@@ -27091,7 +26766,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" "LM2901PWR "
+		(property "manufacturer_part_number" "LM2901BIPWR"
 			(at 48.26 63.5 0)
 			(hide yes)
 			(show_name no)
@@ -27417,7 +27092,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" "RC0805FR-07150RL "
+		(property "manufacturer_part_number" "RC0805FR-07150RL"
 			(at 95.25 88.9 90)
 			(hide yes)
 			(show_name no)
@@ -27455,7 +27130,7 @@
 		(dnp no)
 		(uuid "dcabf54d-8b60-4da4-8f56-ad259e6fd73d")
 		(property "Reference" "C53"
-			(at 234.95 102.8699 0)
+			(at 233.68 103.378 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -27466,7 +27141,7 @@
 			)
 		)
 		(property "Value" "1n"
-			(at 234.442 106.172 0)
+			(at 233.68 105.156 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -27630,7 +27305,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" "CL10B102KC8NNNC "
+		(property "manufacturer_part_number" "CL10B102KC8NNNC"
 			(at 231.14 104.14 0)
 			(hide yes)
 			(show_name no)
@@ -27841,7 +27516,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" "RC0603FR-07100RL "
+		(property "manufacturer_part_number" "RC0603FR-07100RL"
 			(at 27.94 83.82 90)
 			(hide yes)
 			(show_name no)
@@ -27953,7 +27628,7 @@
 		(exclude_from_sim no)
 		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(uuid "e4ef628b-9ca4-451d-abde-364203cd8e6e")
 		(property "Reference" "TP14"
@@ -28311,7 +27986,7 @@
 		(dnp no)
 		(uuid "ee2afb06-862e-4327-aa50-de78a901ad59")
 		(property "Reference" "R75"
-			(at 216.154 51.308 90)
+			(at 215.392 50.8 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -28321,7 +27996,7 @@
 			)
 		)
 		(property "Value" "10k"
-			(at 220.98 56.642 90)
+			(at 215.392 52.832 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -28484,7 +28159,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" "RC0603FR-0710KL "
+		(property "manufacturer_part_number" "RC0603FR-0710KL"
 			(at 218.44 50.8 90)
 			(hide yes)
 			(show_name no)
@@ -28972,17 +28647,6 @@
 				)
 			)
 		)
-		(property "Manufacturer Part Number" "MMA02040C1800FB300"
-			(at 190.5 50.8 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "H (mm)" ""
 			(at 190.5 50.8 90)
 			(hide yes)
@@ -29027,7 +28691,7 @@
 				)
 			)
 		)
-		(property "Manufacturer_Part_Number" "MMA02040C1800FB300 "
+		(property "manufacturer_part_number" "MMA02040C1800FB300"
 			(at 190.5 50.8 90)
 			(hide yes)
 			(show_name no)
