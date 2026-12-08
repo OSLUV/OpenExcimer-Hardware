@@ -6647,7 +6647,7 @@
 				)
 			)
 		)
-		(property "Value" "B5P-VH"
+		(property "Value" "B2P5-VH"
 			(at 1.8151 0.7545 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -6659,7 +6659,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "B5P-VH"
+		(property "Datasheet" ""
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -7129,18 +7129,6 @@
 			(uuid "eb5e82ad-680a-4c18-a654-a453b88c29e2")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/packages3D/643495-2.stp"
-			(hide yes)
-			(offset
-				(xyz 8 0 3.5)
-			)
-			(scale
-				(xyz 1 1 1)
-			)
-			(rotate
-				(xyz -0 -0 -0)
-			)
-		)
 		(model "${KIPRJMOD}/packages3D/B2P5P-VH v2.step"
 			(offset
 				(xyz 7.92 0 0)

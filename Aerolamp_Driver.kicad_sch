@@ -17267,10 +17267,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "9374c120-b0a3-43cd-a0c6-960192d32a45")
 		(property "Reference" "J103"
-			(at 279.4 45.72 0)
+			(at 278.384 49.53 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -17279,8 +17278,9 @@
 				)
 			)
 		)
-		(property "Value" "B5P-VH"
+		(property "Value" "B2P5-VH"
 			(at 279.4 48.26 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -17301,7 +17301,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "B5P-VH"
+		(property "Datasheet" ""
 			(at 270.51 63.5 0)
 			(hide yes)
 			(show_name no)
@@ -17446,8 +17446,7 @@
 			)
 		)
 		(property "manufacturer_part_number" "B2P5-VH"
-			(at 270.51 63.5 0)
-			(hide yes)
+			(at 279.654 67.31 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
