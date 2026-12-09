@@ -5268,12 +5268,6 @@
 		(uuid "32c68a14-4988-4292-9b09-37282c825756")
 	)
 	(junction
-		(at 67.31 144.78)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "3b72bc6c-082f-430d-8f72-d4f8b9759e0c")
-	)
-	(junction
 		(at 255.27 97.79)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -5572,6 +5566,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "fe8fe6b3-02ff-4c4e-935e-01f481fd638b")
+	)
+	(junction
+		(at 67.31 144.78)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "ff62d7e6-142d-4aae-a523-13e3c871d08e")
 	)
 	(no_connect
 		(at 88.9 177.8)
@@ -7303,7 +7303,7 @@
 			(justify right bottom)
 		)
 		(uuid "3139c184-96aa-4544-bf2e-6158ae9f81be")
-		(property "Netclass" "HV_Drain_div"
+		(property "Netzklasse" "HV_Drain_div"
 			(at 150.876 55.88 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7337,7 +7337,7 @@
 			(justify left bottom)
 		)
 		(uuid "4b07d3f9-0be3-49fc-af6a-5e9cf863ff3b")
-		(property "Netclass" "HV_Lamp/2"
+		(property "Netzklasse" "HV_Lamp/2"
 			(at 184.404 32.004 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7373,7 +7373,7 @@
 			(justify left bottom)
 		)
 		(uuid "d89b3006-e645-4016-a3b6-7f9c25052371")
-		(property "Netclass" "HV_Drain"
+		(property "Netzklasse" "HV_Drain"
 			(at 123.8885 40.64 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7408,7 +7408,7 @@
 			(justify left bottom)
 		)
 		(uuid "e6956501-da32-4a8f-9946-c858fabfaed0")
-		(property "Netclass" "HV_Lamp"
+		(property "Netzklasse" "HV_Lamp"
 			(at 186.1185 20.32 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11053,83 +11053,6 @@
 			(project "Aerolamp_Driver"
 				(path "/c6e900e0-9399-44f0-8089-9dd7b8ffe54c/a6851958-ff7d-4101-87c9-84d1a553e12c"
 					(reference "R76")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:+3V3")
-		(at 67.31 144.78 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "1f9db8bf-b356-4fca-b1ed-169b506c3376")
-		(property "Reference" "#PWR085"
-			(at 67.31 148.59 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+3V3"
-			(at 70.866 142.748 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 67.31 144.78 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 67.31 144.78 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+3V3\""
-			(at 67.31 144.78 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "cb1e958a-1ec2-46b2-abea-fea950829509")
-		)
-		(instances
-			(project "Aerolamp_Driver"
-				(path "/c6e900e0-9399-44f0-8089-9dd7b8ffe54c/a6851958-ff7d-4101-87c9-84d1a553e12c"
-					(reference "#PWR085")
 					(unit 1)
 				)
 			)
@@ -27892,6 +27815,83 @@
 			(project "Aerolamp_Driver"
 				(path "/c6e900e0-9399-44f0-8089-9dd7b8ffe54c/a6851958-ff7d-4101-87c9-84d1a553e12c"
 					(reference "#PWR071")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+15V")
+		(at 67.31 144.78 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "eb3c713e-f779-4331-b03b-e867a326ce99")
+		(property "Reference" "#PWR069"
+			(at 67.31 148.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+15V"
+			(at 70.612 141.478 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 67.31 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 67.31 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+15V\""
+			(at 67.31 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "067e23d4-2878-49d5-b61c-6ca6645e7d03")
+		)
+		(instances
+			(project "Aerolamp_Driver"
+				(path "/c6e900e0-9399-44f0-8089-9dd7b8ffe54c/a6851958-ff7d-4101-87c9-84d1a553e12c"
+					(reference "#PWR069")
 					(unit 1)
 				)
 			)
