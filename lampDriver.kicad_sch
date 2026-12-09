@@ -7303,7 +7303,7 @@
 			(justify right bottom)
 		)
 		(uuid "3139c184-96aa-4544-bf2e-6158ae9f81be")
-		(property "Netzklasse" "HV_Drain_div"
+		(property "Netclass" "HV_Drain_div"
 			(at 150.876 55.88 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7337,7 +7337,7 @@
 			(justify left bottom)
 		)
 		(uuid "4b07d3f9-0be3-49fc-af6a-5e9cf863ff3b")
-		(property "Netzklasse" "HV_Lamp/2"
+		(property "Netclass" "HV_Lamp/2"
 			(at 184.404 32.004 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7373,7 +7373,7 @@
 			(justify left bottom)
 		)
 		(uuid "d89b3006-e645-4016-a3b6-7f9c25052371")
-		(property "Netzklasse" "HV_Drain"
+		(property "Netclass" "HV_Drain"
 			(at 123.8885 40.64 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7408,7 +7408,7 @@
 			(justify left bottom)
 		)
 		(uuid "e6956501-da32-4a8f-9946-c858fabfaed0")
-		(property "Netzklasse" "HV_Lamp"
+		(property "Netclass" "HV_Lamp"
 			(at 186.1185 20.32 0)
 			(show_name no)
 			(do_not_autoplace no)
