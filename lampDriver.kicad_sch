@@ -7640,7 +7640,6 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "020ac54f-cd2c-40d3-93ad-25990671767a")
 		(property "Reference" "#PWR087"
 			(at 241.3 80.01 0)
@@ -7654,7 +7653,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 241.3 78.74 0)
+			(at 241.3 77.47 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8879,7 +8878,7 @@
 			)
 		)
 		(property "Value" "+3V3"
-			(at 205.486 62.738 0)
+			(at 201.168 61.214 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10107,7 +10106,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 22.098 70.612 0)
+			(at 25.654 72.644 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10395,6 +10394,7 @@
 		)
 		(property "Value" "DCX114EU-7-F"
 			(at 63.5 184.15 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10596,8 +10596,7 @@
 			)
 		)
 		(property "manufacturer_part_number" "DCX114EU-7-F"
-			(at 50.8 175.26 0)
-			(hide yes)
+			(at 63.5 184.658 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11708,6 +11707,7 @@
 		)
 		(property "Value" "DCX114EU-7-F"
 			(at 113.03 170.18 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11909,8 +11909,7 @@
 			)
 		)
 		(property "manufacturer_part_number" "DCX114EU-7-F"
-			(at 100.33 161.29 0)
-			(hide yes)
+			(at 113.538 170.688 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12717,10 +12716,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "2eaaa981-cf58-4b51-b91a-31ba215516ae")
 		(property "Reference" "L5"
-			(at 63.5 31.75 0)
+			(at 63.246 35.814 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12906,7 +12904,7 @@
 			)
 		)
 		(property "Critical Parameter" "8.2 µH"
-			(at 63.5 34.29 0)
+			(at 63.5 39.37 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13644,7 +13642,7 @@
 		(dnp no)
 		(uuid "355aaf66-f8e5-46e3-90c3-fded678f920c")
 		(property "Reference" "R77"
-			(at 225.298 44.704 90)
+			(at 224.028 44.958 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13654,7 +13652,7 @@
 			)
 		)
 		(property "Value" "1k"
-			(at 223.774 49.53 90)
+			(at 223.52 49.276 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13866,7 +13864,7 @@
 			)
 		)
 		(property "Value" "1ED44175N01BXTSA1"
-			(at 80.518 73.406 0)
+			(at 66.294 92.71 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -14206,7 +14204,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 188.976 59.944 0)
+			(at 190.5 59.944 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -15741,7 +15739,6 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "4d5342ac-83f1-4072-87b8-6cab2c439bc5")
 		(property "Reference" "#PWR095"
 			(at 218.44 60.96 0)
@@ -15755,7 +15752,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 218.44 59.69 0)
+			(at 218.44 58.42 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -16759,7 +16756,7 @@
 			)
 		)
 		(property "Value" "+3V3"
-			(at 221.996 36.83 0)
+			(at 217.678 35.56 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -17313,10 +17310,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "62969aa9-2b6f-4b2f-bcf5-768fce61b7cd")
 		(property "Reference" "R61"
-			(at 104.14 101.6 90)
+			(at 104.14 105.664 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -17326,7 +17322,7 @@
 			)
 		)
 		(property "Value" "1k"
-			(at 104.14 104.14 90)
+			(at 105.41 110.236 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -19044,7 +19040,7 @@
 		(dnp no)
 		(uuid "751d8917-e83c-440a-8601-28d86252efdc")
 		(property "Reference" "R74"
-			(at 199.39 76.454 90)
+			(at 204.978 74.93 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -19054,7 +19050,7 @@
 			)
 		)
 		(property "Value" "10k"
-			(at 204.47 77.47 90)
+			(at 204.978 76.708 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -19556,7 +19552,7 @@
 		(dnp no)
 		(uuid "7bc8fa41-018d-42c1-8237-ce3c0b5d7b44")
 		(property "Reference" "C102"
-			(at 53.594 40.132 0)
+			(at 53.34 41.148 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -19567,7 +19563,7 @@
 			)
 		)
 		(property "Value" "330µ 35V"
-			(at 53.594 42.418 0)
+			(at 53.34 43.434 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -20502,7 +20498,7 @@
 		(dnp no)
 		(uuid "86fc93f7-cc20-40d1-ada2-e1cc81564d57")
 		(property "Reference" "C48"
-			(at 102.87 110.998 0)
+			(at 92.456 111.252 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -20513,7 +20509,7 @@
 			)
 		)
 		(property "Value" "100p"
-			(at 101.854 114.808 0)
+			(at 91.694 113.03 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -20713,10 +20709,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "87b0c62a-ab61-48e2-ac0e-2a6d98468597")
 		(property "Reference" "D19"
-			(at 206.0575 40.64 0)
+			(at 205.486 42.418 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -20726,7 +20721,7 @@
 			)
 		)
 		(property "Value" "BAT54J"
-			(at 206.0575 43.18 0)
+			(at 205.232 44.45 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -21491,7 +21486,7 @@
 		(dnp no)
 		(uuid "916e021d-e5ac-48fc-b968-fbaf47197d4d")
 		(property "Reference" "VR1"
-			(at 85.852 125.476 0)
+			(at 67.31 118.872 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -21503,6 +21498,7 @@
 		)
 		(property "Value" "TC33X-2-103E"
 			(at 85.852 128.016 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -21693,8 +21689,7 @@
 			)
 		)
 		(property "manufacturer_part_number" "TC33X-2-103E"
-			(at 68.58 121.92 0)
-			(hide yes)
+			(at 77.216 127 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -21742,7 +21737,6 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "918b2486-4e08-43dd-a830-ac7630a297c0")
 		(property "Reference" "#PWR073"
 			(at 209.55 60.96 0)
@@ -21756,7 +21750,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 209.55 59.69 0)
+			(at 209.55 58.42 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -21833,7 +21827,7 @@
 			)
 		)
 		(property "Value" "+3V3"
-			(at 28.956 51.308 0)
+			(at 24.892 49.53 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -21897,11 +21891,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "92b7fd98-681a-434f-a6a5-4dd60b7f2c2b")
 		(property "Reference" "L101"
-			(at 173.0375 26.67 0)
-			(hide yes)
+			(at 170.688 32.258 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -22102,8 +22094,7 @@
 			)
 		)
 		(property "manufacturer_part_number" "OSLUV_ETD29"
-			(at 162.56 35.56 0)
-			(hide yes)
+			(at 166.624 34.29 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -22237,7 +22228,7 @@
 		(dnp no)
 		(uuid "932a3bc5-fde5-4ad3-84f1-05f43f892a7d")
 		(property "Reference" "C44"
-			(at 59.182 71.12 0)
+			(at 64.008 71.628 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -22248,7 +22239,7 @@
 			)
 		)
 		(property "Value" "100n"
-			(at 58.928 69.088 0)
+			(at 63.5 73.406 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -22448,7 +22439,6 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "938b45ca-ce23-4a69-8cd2-aafbb42a49bd")
 		(property "Reference" "#PWR083"
 			(at 67.31 166.37 0)
@@ -22462,7 +22452,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 67.31 165.1 0)
+			(at 67.31 163.83 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -22603,10 +22593,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "a737040f-9db5-46c7-8335-8de5639205c1")
 		(property "Reference" "R63"
-			(at 105.41 77.47 90)
+			(at 104.648 79.502 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -22616,7 +22605,7 @@
 			)
 		)
 		(property "Value" "150R 0805"
-			(at 105.41 80.01 90)
+			(at 106.172 81.534 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -23029,7 +23018,7 @@
 		(dnp no)
 		(uuid "a9f27c9b-12eb-4fe0-97d7-f0dd372ed1a2")
 		(property "Reference" "R72"
-			(at 196.342 40.894 90)
+			(at 197.866 44.958 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -23039,7 +23028,7 @@
 			)
 		)
 		(property "Value" "3k3"
-			(at 196.596 43.18 90)
+			(at 197.866 49.276 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -24226,7 +24215,7 @@
 		(dnp no)
 		(uuid "b9c38fbf-0b92-4864-8f28-7b23bbd5674d")
 		(property "Reference" "D21"
-			(at 221.234 39.37 90)
+			(at 213.106 41.402 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -24237,7 +24226,7 @@
 			)
 		)
 		(property "Value" "BAT54J"
-			(at 220.726 41.91 90)
+			(at 210.058 43.688 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -24567,7 +24556,6 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "c0bc2548-dd72-4c00-aad5-036f3d16b9f6")
 		(property "Reference" "#PWR044"
 			(at 39.37 80.01 0)
@@ -24581,7 +24569,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 39.37 78.74 0)
+			(at 39.37 77.47 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -24871,7 +24859,7 @@
 			)
 		)
 		(property "Value" "+3V3"
-			(at 32.766 140.208 0)
+			(at 28.448 138.684 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -25147,7 +25135,6 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "c6fc7dc4-2fe3-4dff-abce-69ff64a3421a")
 		(property "Reference" "#PWR059"
 			(at 78.74 104.14 0)
@@ -25161,7 +25148,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 78.74 102.87 0)
+			(at 78.74 101.854 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -25449,7 +25436,6 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "ca60af58-84ba-400d-8e8f-73c2ab2bdc70")
 		(property "Reference" "#PWR099"
 			(at 246.38 80.01 0)
@@ -25463,7 +25449,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 246.38 78.74 0)
+			(at 246.38 77.47 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -25785,10 +25771,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "cfd4be98-e089-4dce-a83f-c89bae1962bc")
 		(property "Reference" "R73"
-			(at 204.47 67.3099 0)
+			(at 203.2 67.056 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -25799,7 +25784,7 @@
 			)
 		)
 		(property "Value" "10k"
-			(at 204.47 69.8499 0)
+			(at 203.2 69.596 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -25999,7 +25984,6 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "d2e73dfa-2330-4272-b9e9-bcebbb609c69")
 		(property "Reference" "#PWR084"
 			(at 29.21 163.83 0)
@@ -26013,7 +25997,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 29.21 162.56 0)
+			(at 29.21 161.29 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -27752,7 +27736,6 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "e726a25b-c320-4274-b2d7-ef6d8c17906b")
 		(property "Reference" "#PWR071"
 			(at 110.49 78.74 0)
@@ -27766,7 +27749,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 110.49 77.47 0)
+			(at 110.49 76.2 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects

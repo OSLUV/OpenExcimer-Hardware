@@ -2448,7 +2448,6 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "1bf91e06-a421-4e17-a74e-2f7c10cc6361")
 		(property "Reference" "#PWR03"
 			(at 161.29 95.25 0)
@@ -2462,7 +2461,7 @@
 			)
 		)
 		(property "Value" "+15V"
-			(at 161.29 86.36 0)
+			(at 161.29 87.63 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2861,10 +2860,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "3a1c74df-7bc9-4e15-a706-9ce9175f887b")
 		(property "Reference" "D15"
-			(at 241.6175 78.74 0)
+			(at 241.554 80.264 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2874,7 +2872,7 @@
 			)
 		)
 		(property "Value" "LED gr 0603"
-			(at 241.6175 81.28 0)
+			(at 241.554 82.804 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3163,7 +3161,6 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "410278dd-5a76-4e17-aeb6-ffa655707759")
 		(property "Reference" "#PWR01"
 			(at 222.25 90.17 0)
@@ -3177,7 +3174,7 @@
 			)
 		)
 		(property "Value" "+3V3"
-			(at 222.25 81.28 0)
+			(at 221.488 82.55 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
