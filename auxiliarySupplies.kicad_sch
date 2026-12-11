@@ -11,6 +11,129 @@
 		(company "AEROLAMP (L. Fauth / Hansmann electronic)")
 	)
 	(lib_symbols
+		(symbol "Connector:TestPoint"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0.762)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "TP"
+				(at 0 6.858 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "TestPoint"
+				(at 0 5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 5.08 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 5.08 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "test point"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "test point tp"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "Pin* Test*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "TestPoint_0_1"
+				(circle
+					(center 0 3.302)
+					(radius 0.762)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "TestPoint_1_1"
+				(pin passive line
+					(at 0 0 90)
+					(length 2.54)
+					(name "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Device:C"
 			(pin_numbers
 				(hide yes)
@@ -1578,6 +1701,12 @@
 		(uuid "617ffd3b-fe4f-49ad-9058-ec02764af063")
 	)
 	(junction
+		(at 217.17 93.98)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "65a8a047-90ea-4c1d-a971-5d9d3346ce35")
+	)
+	(junction
 		(at 69.85 88.9)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -1632,22 +1761,16 @@
 		(uuid "bd53e4c8-c262-4bf9-96fd-61d185e896ab")
 	)
 	(junction
-		(at 154.94 91.44)
+		(at 147.32 91.44)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "c08d5957-89c3-4c18-8213-fa2c5d0858b7")
+		(uuid "bdce7dc3-f1df-4405-b82e-8c078ac8f32f")
 	)
 	(junction
 		(at 107.95 101.6)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "c59b05e3-0ed4-4c79-92af-d079b729af5b")
-	)
-	(junction
-		(at 60.96 101.6)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "c8bb52f2-df4b-4a26-9a70-9328e6a4d592")
 	)
 	(junction
 		(at 69.85 101.6)
@@ -1791,16 +1914,6 @@
 	)
 	(wire
 		(pts
-			(xy 57.15 101.6) (xy 60.96 101.6)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "386e4b3e-164d-4d07-9fe1-11c8a88d11b1")
-	)
-	(wire
-		(pts
 			(xy 107.95 78.74) (xy 113.03 78.74)
 		)
 		(stroke
@@ -1861,16 +1974,6 @@
 	)
 	(wire
 		(pts
-			(xy 222.25 93.98) (xy 224.79 93.98)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "4d08273c-c4bf-4ccf-a185-74f0c5e63485")
-	)
-	(wire
-		(pts
 			(xy 247.65 86.36) (xy 247.65 87.63)
 		)
 		(stroke
@@ -1888,16 +1991,6 @@
 			(type default)
 		)
 		(uuid "55ffff2f-9e17-48ad-84c2-2d71bc5d0166")
-	)
-	(wire
-		(pts
-			(xy 154.94 91.44) (xy 139.7 91.44)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "598afdd8-77cd-4603-b089-6b786e03a656")
 	)
 	(wire
 		(pts
@@ -1931,7 +2024,7 @@
 	)
 	(wire
 		(pts
-			(xy 205.74 93.98) (xy 222.25 93.98)
+			(xy 205.74 93.98) (xy 217.17 93.98)
 		)
 		(stroke
 			(width 0)
@@ -1968,6 +2061,16 @@
 			(type default)
 		)
 		(uuid "7c7ab392-a54b-4e8d-91de-93269bdf73f4")
+	)
+	(wire
+		(pts
+			(xy 147.32 91.44) (xy 139.7 91.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "80fb569e-c921-47d9-b331-f5a01d5c29a8")
 	)
 	(wire
 		(pts
@@ -2011,13 +2114,23 @@
 	)
 	(wire
 		(pts
-			(xy 154.94 91.44) (xy 161.29 91.44)
+			(xy 147.32 91.44) (xy 161.29 91.44)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "8e0ed8ac-4b45-407d-b2c7-a4bd344615bc")
+	)
+	(wire
+		(pts
+			(xy 217.17 93.98) (xy 222.25 93.98)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9b474b4e-aec4-441c-832c-feaf3c7ca0ed")
 	)
 	(wire
 		(pts
@@ -2048,16 +2161,6 @@
 			(type default)
 		)
 		(uuid "a95e4641-0205-4e51-b585-7a88d4c22669")
-	)
-	(wire
-		(pts
-			(xy 154.94 86.36) (xy 154.94 91.44)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ae89b4f6-7cf4-4266-ba02-ed40e971de2a")
 	)
 	(wire
 		(pts
@@ -2259,39 +2362,6 @@
 		)
 		(uuid "f7e1d62d-a049-4262-a419-86fabe5d9317")
 	)
-	(hierarchical_label "+3V3"
-		(shape passive)
-		(at 224.79 93.98 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "1caad30c-5909-4b13-8a21-65cb9ff9ee11")
-	)
-	(hierarchical_label "GND"
-		(shape passive)
-		(at 57.15 101.6 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "4942294f-82e2-4203-95c2-32b28f3fa76e")
-	)
-	(hierarchical_label "+15V"
-		(shape passive)
-		(at 154.94 86.36 90)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "5b50f3fb-59a8-4a1b-9632-f1ae93b04573")
-	)
 	(hierarchical_label "24V_FUSE"
 		(shape passive)
 		(at 57.15 88.9 180)
@@ -2439,39 +2509,40 @@
 		)
 	)
 	(symbol
-		(lib_id "power:+15V")
-		(at 161.29 91.44 0)
+		(lib_id "Connector:TestPoint")
+		(at 217.17 93.98 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
-		(uuid "1bf91e06-a421-4e17-a74e-2f7c10cc6361")
-		(property "Reference" "#PWR03"
-			(at 161.29 95.25 0)
-			(hide yes)
+		(uuid "14376b6a-3c69-4fba-9e18-3abb0a63a24a")
+		(property "Reference" "TP6"
+			(at 215.646 87.122 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
-		(property "Value" "+15V"
-			(at 161.29 87.63 0)
+		(property "Value" "+3V3"
+			(at 214.122 88.9 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
-		(property "Footprint" ""
-			(at 161.29 91.44 0)
+		(property "Footprint" "Library:TestPoint_Pad_D1.0mm"
+			(at 222.25 93.98 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2482,7 +2553,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 161.29 91.44 0)
+			(at 222.25 93.98 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2492,8 +2563,129 @@
 				)
 			)
 		)
-		(property "Description" "Power symbol creates a global label with name \"+15V\""
-			(at 161.29 91.44 0)
+		(property "Description" "test point"
+			(at 217.17 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Arrow Part Number" ""
+			(at 217.17 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Arrow Price/Stock" ""
+			(at 217.17 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Field10" ""
+			(at 217.17 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "L (mH)" ""
+			(at 217.17 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Material" ""
+			(at 217.17 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "RDC max. (mΩ)" ""
+			(at 217.17 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "VT (V (AC))" ""
+			(at 217.17 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "H (mm)" ""
+			(at 217.17 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "L (mm)" ""
+			(at 217.17 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "VR (V (AC))" ""
+			(at 217.17 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "W (mm)" ""
+			(at 217.17 93.98 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2504,12 +2696,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "dfd28365-1822-4fa9-85f7-6a6fcc35a4c7")
+			(uuid "2412ac33-9d45-4358-8d75-b41e3cc2fb51")
 		)
 		(instances
 			(project "Aerolamp_Driver"
 				(path "/c6e900e0-9399-44f0-8089-9dd7b8ffe54c/e7473a6b-f9e1-4ed9-a367-84eba1418dac"
-					(reference "#PWR03")
+					(reference "TP6")
 					(unit 1)
 				)
 			)
@@ -4845,6 +5037,83 @@
 		)
 	)
 	(symbol
+		(lib_id "power:+15V")
+		(at 161.29 91.44 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "b23f47d3-adf8-4150-8d03-842f5f201367")
+		(property "Reference" "#PWR082"
+			(at 161.29 95.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+16V"
+			(at 164.592 88.138 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 161.29 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 161.29 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+16V\""
+			(at 161.29 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "f8bc1185-5f22-4d7b-950f-13a26206859b")
+		)
+		(instances
+			(project "Aerolamp_Driver"
+				(path "/c6e900e0-9399-44f0-8089-9dd7b8ffe54c/e7473a6b-f9e1-4ed9-a367-84eba1418dac"
+					(reference "#PWR082")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:C")
 		(at 161.29 96.52 0)
 		(unit 1)
@@ -5504,7 +5773,7 @@
 				)
 			)
 		)
-		(property "Value" "10Meg"
+		(property "Value" "1Meg5"
 			(at 89.154 71.12 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5668,7 +5937,7 @@
 				)
 			)
 		)
-		(property "manufacturer_part_number" "RC0603FR-0710ML"
+		(property "manufacturer_part_number" " RC0603FR-071M5L "
 			(at 86.36 68.58 90)
 			(hide yes)
 			(show_name no)
@@ -6114,6 +6383,205 @@
 			(project "Aerolamp_Driver"
 				(path "/c6e900e0-9399-44f0-8089-9dd7b8ffe54c/e7473a6b-f9e1-4ed9-a367-84eba1418dac"
 					(reference "R49")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 147.32 91.44 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(in_pos_files no)
+		(dnp no)
+		(uuid "f4fc5fca-2f09-42aa-b797-044d82775a2b")
+		(property "Reference" "TP7"
+			(at 145.796 84.582 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "+16V"
+			(at 144.272 86.36 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Library:TestPoint_Pad_D1.0mm"
+			(at 152.4 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 152.4 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 147.32 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Arrow Part Number" ""
+			(at 147.32 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Arrow Price/Stock" ""
+			(at 147.32 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Field10" ""
+			(at 147.32 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "L (mH)" ""
+			(at 147.32 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Material" ""
+			(at 147.32 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "RDC max. (mΩ)" ""
+			(at 147.32 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "VT (V (AC))" ""
+			(at 147.32 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "H (mm)" ""
+			(at 147.32 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "L (mm)" ""
+			(at 147.32 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "VR (V (AC))" ""
+			(at 147.32 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "W (mm)" ""
+			(at 147.32 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "35a70d9b-fa74-4fec-bb81-627d287a54c0")
+		)
+		(instances
+			(project "Aerolamp_Driver"
+				(path "/c6e900e0-9399-44f0-8089-9dd7b8ffe54c/e7473a6b-f9e1-4ed9-a367-84eba1418dac"
+					(reference "TP7")
 					(unit 1)
 				)
 			)
