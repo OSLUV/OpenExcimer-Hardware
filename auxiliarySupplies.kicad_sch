@@ -808,252 +808,6 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Hansmann:AP63300WU-7"
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "IC"
-				(at 21.59 7.62 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left top)
-				)
-			)
-			(property "Value" "AP63300WU-7"
-				(at 21.59 5.08 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left top)
-				)
-			)
-			(property "Footprint" "SOT95P280X90-6N"
-				(at 21.59 -94.92 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left top)
-				)
-			)
-			(property "Datasheet" "${KIPRJMOD}/Datasheets/AP63300-AP63301_7face903cf.pdf"
-				(at 21.59 -194.92 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left top)
-				)
-			)
-			(property "Description" "DCDC CONV HV BUCK TSOT26"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Height" "0.9"
-				(at 21.59 -394.92 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left top)
-				)
-			)
-			(property "Mouser Part Number" "621-AP63300WU-7"
-				(at 21.59 -494.92 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left top)
-				)
-			)
-			(property "Mouser Price/Stock" "https://www.mouser.co.uk/ProductDetail/Diodes-Incorporated/AP63300WU-7?qs=bZr6mbWTK5nNNXnHDcrFZg%3D%3D"
-				(at 21.59 -594.92 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left top)
-				)
-			)
-			(property "Manufacturer_Name" "Diodes Incorporated"
-				(at 21.59 -694.92 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left top)
-				)
-			)
-			(property "Manufacturer_Part_Number" "AP63300WU-7"
-				(at 21.59 -794.92 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left top)
-				)
-			)
-			(symbol "AP63300WU-7_1_1"
-				(rectangle
-					(start 5.08 2.54)
-					(end 20.32 -7.62)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type background)
-					)
-				)
-				(pin passive line
-					(at 0 0 0)
-					(length 5.08)
-					(name "FB"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 0 -2.54 0)
-					(length 5.08)
-					(name "EN"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 0 -5.08 0)
-					(length 5.08)
-					(name "VIN"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 25.4 -5.08 180)
-					(length 5.08)
-					(name "GND"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "4"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 25.4 -2.54 180)
-					(length 5.08)
-					(name "SW"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "5"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 25.4 0 180)
-					(length 5.08)
-					(name "BST"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "6"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "Hansmann:LP2985-33DBVR"
 			(exclude_from_sim no)
 			(in_bom yes)
@@ -1272,6 +1026,199 @@
 						)
 					)
 					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Hansmann_Spannungsversorgung:DCP3603A"
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "IC5"
+				(at -0.762 6.858 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "DCP3603A"
+				(at -1.016 -6.604 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "Library:SOT95P280X90-6N_Wave"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "${KIPRJMOD}/Data_Sheets/dcp3603_91949fbc2e.pdf"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "manufacturer_part_number" "DCP3603ACMR"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "DCP3603A_1_1"
+				(rectangle
+					(start -7.62 5.08)
+					(end 6.35 -5.08)
+					(stroke
+						(width 0)
+						(type solid)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(pin passive line
+					(at 11.43 2.54 180)
+					(length 5.08)
+					(name "BOOT"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 11.43 -2.54 180)
+					(length 5.08)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -12.7 2.54 0)
+					(length 5.08)
+					(name "FB"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -12.7 0 0)
+					(length 5.08)
+					(name "EN"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -12.7 -2.54 0)
+					(length 5.08)
+					(name "VIN"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 11.43 0 180)
+					(length 5.08)
+					(name "SW"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "6"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -1676,6 +1623,34 @@
 			(embedded_fonts no)
 		)
 	)
+	(text "Inductor current:\nI,L3,mean ≈ 32 mA\nI,L3,peak < 600 mA"
+		(exclude_from_sim no)
+		(at 114.3 106.426 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "7f50eef3-220c-4692-aca7-075ccffd0044")
+	)
+	(text "Uout = 16.15 V"
+		(exclude_from_sim no)
+		(at 140.462 81.788 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "fe891850-57de-4bfe-864f-7c6c8a0d1bab")
+	)
+	(junction
+		(at 83.82 76.2)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "0ead5d07-2e78-4d68-a684-bc05041d0a61")
+	)
 	(junction
 		(at 167.64 91.44)
 		(diameter 0)
@@ -1695,12 +1670,6 @@
 		(uuid "546dad85-ae65-4595-a387-f87226212a5b")
 	)
 	(junction
-		(at 139.7 91.44)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "617ffd3b-fe4f-49ad-9058-ec02764af063")
-	)
-	(junction
 		(at 217.17 93.98)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -1713,16 +1682,16 @@
 		(uuid "68874ace-f806-41de-a304-06a3d56e2171")
 	)
 	(junction
+		(at 83.82 93.98)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "74042fe4-4933-4c41-b1d3-2dc77e22d229")
+	)
+	(junction
 		(at 60.96 88.9)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "76c28e8e-39e1-4dba-b705-d58daad6c312")
-	)
-	(junction
-		(at 139.7 101.6)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "77316991-9a83-4a3b-994d-c525e65a8c81")
 	)
 	(junction
 		(at 97.79 76.2)
@@ -1785,22 +1754,10 @@
 		(uuid "d2e138c3-1f20-48ed-a231-017eeb784176")
 	)
 	(junction
-		(at 82.55 93.98)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "d74ab08e-1075-4422-877c-b76f98ba2dc4")
-	)
-	(junction
 		(at 222.25 86.36)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "dab5b79c-b5a0-4f8b-9a51-096adc5892c7")
-	)
-	(junction
-		(at 82.55 76.2)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "e96dcc1c-f173-4a5e-b3dd-af1a8888e0d3")
 	)
 	(wire
 		(pts
@@ -1814,16 +1771,6 @@
 	)
 	(wire
 		(pts
-			(xy 139.7 91.44) (xy 133.35 91.44)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "0ceef06c-ee9f-490b-9372-460c1aff6f9a")
-	)
-	(wire
-		(pts
 			(xy 113.03 91.44) (xy 120.65 91.44)
 		)
 		(stroke
@@ -1831,26 +1778,6 @@
 			(type default)
 		)
 		(uuid "0e573d1e-f54c-4237-b03c-18382ba07cd1")
-	)
-	(wire
-		(pts
-			(xy 82.55 68.58) (xy 82.55 76.2)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "0fd7df77-62dc-4439-86e9-8e9c8eb8bae8")
-	)
-	(wire
-		(pts
-			(xy 139.7 101.6) (xy 161.29 101.6)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "11493e30-bdf1-458c-bee0-b4a1d5f03983")
 	)
 	(wire
 		(pts
@@ -1874,7 +1801,17 @@
 	)
 	(wire
 		(pts
-			(xy 90.17 76.2) (xy 97.79 76.2)
+			(xy 83.82 68.58) (xy 83.82 76.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "22d071a6-c952-484b-bb3f-346bc0b529e7")
+	)
+	(wire
+		(pts
+			(xy 92.71 76.2) (xy 97.79 76.2)
 		)
 		(stroke
 			(width 0)
@@ -1914,7 +1851,17 @@
 	)
 	(wire
 		(pts
-			(xy 107.95 78.74) (xy 113.03 78.74)
+			(xy 85.09 76.2) (xy 83.82 76.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3759c961-c116-4178-a3a7-0ea66ceb8e7b")
+	)
+	(wire
+		(pts
+			(xy 107.95 83.82) (xy 113.03 83.82)
 		)
 		(stroke
 			(width 0)
@@ -1944,7 +1891,7 @@
 	)
 	(wire
 		(pts
-			(xy 107.95 88.9) (xy 107.95 78.74)
+			(xy 107.95 88.9) (xy 107.95 83.82)
 		)
 		(stroke
 			(width 0)
@@ -1964,7 +1911,7 @@
 	)
 	(wire
 		(pts
-			(xy 71.12 76.2) (xy 82.55 76.2)
+			(xy 71.12 76.2) (xy 83.82 76.2)
 		)
 		(stroke
 			(width 0)
@@ -1984,7 +1931,7 @@
 	)
 	(wire
 		(pts
-			(xy 82.55 91.44) (xy 82.55 93.98)
+			(xy 83.82 91.44) (xy 83.82 93.98)
 		)
 		(stroke
 			(width 0)
@@ -2054,7 +2001,7 @@
 	)
 	(wire
 		(pts
-			(xy 82.55 93.98) (xy 80.01 93.98)
+			(xy 83.82 93.98) (xy 80.01 93.98)
 		)
 		(stroke
 			(width 0)
@@ -2064,7 +2011,7 @@
 	)
 	(wire
 		(pts
-			(xy 147.32 91.44) (xy 139.7 91.44)
+			(xy 133.35 91.44) (xy 147.32 91.44)
 		)
 		(stroke
 			(width 0)
@@ -2144,7 +2091,7 @@
 	)
 	(wire
 		(pts
-			(xy 133.35 101.6) (xy 139.7 101.6)
+			(xy 133.35 101.6) (xy 161.29 101.6)
 		)
 		(stroke
 			(width 0)
@@ -2161,16 +2108,6 @@
 			(type default)
 		)
 		(uuid "a95e4641-0205-4e51-b585-7a88d4c22669")
-	)
-	(wire
-		(pts
-			(xy 113.03 88.9) (xy 113.03 91.44)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "af436656-5730-4755-b0c2-65bdc4c7f4f9")
 	)
 	(wire
 		(pts
@@ -2191,16 +2128,6 @@
 			(type default)
 		)
 		(uuid "b4538b35-cf14-47b3-bfd3-8dcd73a514b5")
-	)
-	(wire
-		(pts
-			(xy 139.7 99.06) (xy 139.7 101.6)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b7532d1d-ae45-4cba-af57-36ccc0b6b2f7")
 	)
 	(wire
 		(pts
@@ -2294,6 +2221,16 @@
 	)
 	(wire
 		(pts
+			(xy 85.09 68.58) (xy 83.82 68.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d9643f31-44e9-471b-944a-e3b7d85e5413")
+	)
+	(wire
+		(pts
 			(xy 167.64 91.44) (xy 167.64 96.52)
 		)
 		(stroke
@@ -2304,23 +2241,13 @@
 	)
 	(wire
 		(pts
-			(xy 90.17 68.58) (xy 97.79 68.58)
+			(xy 92.71 68.58) (xy 97.79 68.58)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "df0d4f16-aa50-4e6a-a271-bf0f64083d53")
-	)
-	(wire
-		(pts
-			(xy 113.03 78.74) (xy 113.03 81.28)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e45935fb-cc4e-4348-b7ff-f2ba71467879")
 	)
 	(wire
 		(pts
@@ -2354,7 +2281,7 @@
 	)
 	(wire
 		(pts
-			(xy 82.55 76.2) (xy 82.55 88.9)
+			(xy 83.82 76.2) (xy 83.82 88.9)
 		)
 		(stroke
 			(width 0)
@@ -4350,7 +4277,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 113.03 85.09 0)
+		(at 113.03 87.63 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4360,7 +4287,7 @@
 		(dnp no)
 		(uuid "a5934aea-f091-4b3d-ba33-84bbce6dea04")
 		(property "Reference" "C34"
-			(at 115.316 84.074 0)
+			(at 115.062 82.296 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4371,7 +4298,7 @@
 			)
 		)
 		(property "Value" "100n"
-			(at 115.316 85.852 0)
+			(at 115.062 84.074 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4382,7 +4309,7 @@
 			)
 		)
 		(property "Footprint" "Library:Capacitor_SMD__C_0603_1608Metric_922116857e"
-			(at 113.9952 88.9 0)
+			(at 113.9952 91.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4393,7 +4320,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 113.03 85.09 0)
+			(at 113.03 87.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4404,7 +4331,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 113.03 85.09 0)
+			(at 113.03 87.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4415,7 +4342,7 @@
 			)
 		)
 		(property "Arrow Part Number" ""
-			(at 113.03 85.09 0)
+			(at 113.03 87.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4426,7 +4353,7 @@
 			)
 		)
 		(property "Arrow Price/Stock" ""
-			(at 113.03 85.09 0)
+			(at 113.03 87.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4437,7 +4364,7 @@
 			)
 		)
 		(property "Field10" ""
-			(at 113.03 85.09 0)
+			(at 113.03 87.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4448,7 +4375,7 @@
 			)
 		)
 		(property "L (mH)" ""
-			(at 113.03 85.09 0)
+			(at 113.03 87.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4459,7 +4386,7 @@
 			)
 		)
 		(property "Material" ""
-			(at 113.03 85.09 0)
+			(at 113.03 87.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4470,7 +4397,7 @@
 			)
 		)
 		(property "RDC max. (mΩ)" ""
-			(at 113.03 85.09 0)
+			(at 113.03 87.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4481,7 +4408,7 @@
 			)
 		)
 		(property "VT (V (AC))" ""
-			(at 113.03 85.09 0)
+			(at 113.03 87.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4492,7 +4419,7 @@
 			)
 		)
 		(property "H (mm)" ""
-			(at 113.03 85.09 0)
+			(at 113.03 87.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4503,7 +4430,7 @@
 			)
 		)
 		(property "L (mm)" ""
-			(at 113.03 85.09 0)
+			(at 113.03 87.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4514,7 +4441,7 @@
 			)
 		)
 		(property "VR (V (AC))" ""
-			(at 113.03 85.09 0)
+			(at 113.03 87.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4525,7 +4452,7 @@
 			)
 		)
 		(property "W (mm)" ""
-			(at 113.03 85.09 0)
+			(at 113.03 87.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4536,7 +4463,7 @@
 			)
 		)
 		(property "manufacturer_part_number" "CL10B104KC8NNNC"
-			(at 113.03 85.09 0)
+			(at 113.03 87.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4556,6 +4483,108 @@
 			(project "Aerolamp_Driver"
 				(path "/c6e900e0-9399-44f0-8089-9dd7b8ffe54c/e7473a6b-f9e1-4ed9-a367-84eba1418dac"
 					(reference "C34")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Hansmann_Spannungsversorgung:DCP3603A")
+		(at 96.52 91.44 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "a8ed0cdd-d625-4f1b-95c3-cf541648fd2b")
+		(property "Reference" "IC5"
+			(at 95.758 84.582 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "LMR54410"
+			(at 95.504 98.044 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Library:SOT95P280X90-6N_Wave"
+			(at 96.52 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "${KIPRJMOD}/Data_Sheets/lmr54410_55242b59ee.pdf"
+			(at 96.52 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 96.52 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "manufacturer_part_number" "LMR54410DBVR"
+			(at 96.52 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "9db4b2d5-7ff0-4b9e-b99c-a634d831b1d7")
+		)
+		(pin "2"
+			(uuid "9cab175d-87fb-4dc0-8e06-cf12daa236ed")
+		)
+		(pin "5"
+			(uuid "77f96140-f086-4f4e-b92d-2d4e7c73cc59")
+		)
+		(pin "6"
+			(uuid "d08fc440-d68a-4176-8892-c1cabedd229d")
+		)
+		(pin "4"
+			(uuid "e57d5e7f-6548-43d7-a815-409cfe27e116")
+		)
+		(pin "3"
+			(uuid "859e56b3-79d4-4e0e-8c40-36bbb886620d")
+		)
+		(instances
+			(project "Aerolamp_Driver"
+				(path "/c6e900e0-9399-44f0-8089-9dd7b8ffe54c/e7473a6b-f9e1-4ed9-a367-84eba1418dac"
+					(reference "IC5")
 					(unit 1)
 				)
 			)
@@ -4770,267 +4799,6 @@
 			(project "Aerolamp_Driver"
 				(path "/c6e900e0-9399-44f0-8089-9dd7b8ffe54c/e7473a6b-f9e1-4ed9-a367-84eba1418dac"
 					(reference "C36")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Hansmann:AP63300WU-7")
-		(at 82.55 88.9 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "b03fa62f-e3a9-429e-b9b2-4e3d535f736b")
-		(property "Reference" "IC5"
-			(at 89.154 85.09 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "AP63300WU-7"
-			(at 95.25 83.82 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Library:SOT95P280X90-6N_Wave"
-			(at 104.14 183.82 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Datasheet" "${KIPRJMOD}/Datasheets/AP63300-AP63301_7face903cf.pdf"
-			(at 104.14 283.82 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Description" "DCDC CONV HV BUCK TSOT26"
-			(at 82.55 88.9 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Height" "0.9"
-			(at 104.14 483.82 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Mouser Part Number" "621-AP63300WU-7"
-			(at 104.14 583.82 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Manufacturer" "Diodes Incorporated"
-			(at 104.14 783.82 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Arrow Part Number" ""
-			(at 82.55 88.9 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Arrow Price/Stock" ""
-			(at 82.55 88.9 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Field10" ""
-			(at 82.55 88.9 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "L (mH)" ""
-			(at 82.55 88.9 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Material" ""
-			(at 82.55 88.9 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "RDC max. (mΩ)" ""
-			(at 82.55 88.9 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "VT (V (AC))" ""
-			(at 82.55 88.9 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "H (mm)" ""
-			(at 82.55 88.9 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "L (mm)" ""
-			(at 82.55 88.9 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "VR (V (AC))" ""
-			(at 82.55 88.9 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "W (mm)" ""
-			(at 82.55 88.9 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "manufacturer_part_number" "AP63300WU-7"
-			(at 94.742 97.79 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "3"
-			(uuid "c6fb539c-e1a6-451b-99a5-df51182b1036")
-		)
-		(pin "2"
-			(uuid "e5cc696b-6f3b-44e7-8ca0-ad2985927c4e")
-		)
-		(pin "1"
-			(uuid "a2a66829-46c7-4ad5-8f1e-2e0b31136fa8")
-		)
-		(pin "4"
-			(uuid "2ac8ca20-891a-462c-9ffa-3cf9d4cc3374")
-		)
-		(pin "5"
-			(uuid "c522064b-8443-441d-a0c9-d2dedaa5e2da")
-		)
-		(pin "6"
-			(uuid "f2c6c6c5-bb1a-457f-b358-f3f37212c3cc")
-		)
-		(instances
-			(project "Aerolamp_Driver"
-				(path "/c6e900e0-9399-44f0-8089-9dd7b8ffe54c/e7473a6b-f9e1-4ed9-a367-84eba1418dac"
-					(reference "IC5")
 					(unit 1)
 				)
 			)
@@ -5540,221 +5308,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:C")
-		(at 139.7 95.25 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "cadb1cfe-3844-4c59-8157-b9fbfb9677c5")
-		(property "Reference" "C35"
-			(at 142.24 94.234 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "100n"
-			(at 142.24 96.266 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Library:Capacitor_SMD__C_0603_1608Metric_922116857e"
-			(at 140.6652 99.06 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 139.7 95.25 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Unpolarized capacitor"
-			(at 139.7 95.25 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Arrow Part Number" ""
-			(at 139.7 95.25 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Arrow Price/Stock" ""
-			(at 139.7 95.25 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Field10" ""
-			(at 139.7 95.25 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "L (mH)" ""
-			(at 139.7 95.25 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Material" ""
-			(at 139.7 95.25 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "RDC max. (mΩ)" ""
-			(at 139.7 95.25 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "VT (V (AC))" ""
-			(at 139.7 95.25 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "H (mm)" ""
-			(at 139.7 95.25 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "L (mm)" ""
-			(at 139.7 95.25 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "VR (V (AC))" ""
-			(at 139.7 95.25 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "W (mm)" ""
-			(at 139.7 95.25 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "manufacturer_part_number" "CL10B104KC8NNNC"
-			(at 139.7 95.25 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "52a8f591-8985-45cd-84ad-e429a3ad9c7d")
-		)
-		(pin "2"
-			(uuid "946b20d4-026d-4cdf-bf2e-fa36811edc18")
-		)
-		(instances
-			(project "Aerolamp_Driver"
-				(path "/c6e900e0-9399-44f0-8089-9dd7b8ffe54c/e7473a6b-f9e1-4ed9-a367-84eba1418dac"
-					(reference "C35")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:R")
-		(at 86.36 68.58 90)
+		(at 88.9 68.58 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5764,7 +5319,7 @@
 		(dnp no)
 		(uuid "cf9aac70-f524-4f27-b940-0dabcd34afc5")
 		(property "Reference" "R48"
-			(at 86.36 66.04 90)
+			(at 88.9 66.04 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5774,7 +5329,7 @@
 			)
 		)
 		(property "Value" "1Meg5"
-			(at 89.154 71.12 90)
+			(at 88.646 71.12 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5784,7 +5339,7 @@
 			)
 		)
 		(property "Footprint" "Library:Resistor_SMD__R_0603_1608Metric_4dbcf6f13a"
-			(at 86.36 70.358 90)
+			(at 88.9 70.358 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5795,7 +5350,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 86.36 68.58 0)
+			(at 88.9 68.58 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5806,7 +5361,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 86.36 68.58 0)
+			(at 88.9 68.58 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5817,7 +5372,7 @@
 			)
 		)
 		(property "Arrow Part Number" ""
-			(at 86.36 68.58 90)
+			(at 88.9 68.58 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5828,7 +5383,7 @@
 			)
 		)
 		(property "Arrow Price/Stock" ""
-			(at 86.36 68.58 90)
+			(at 88.9 68.58 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5839,7 +5394,7 @@
 			)
 		)
 		(property "Field10" ""
-			(at 86.36 68.58 90)
+			(at 88.9 68.58 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5850,7 +5405,7 @@
 			)
 		)
 		(property "L (mH)" ""
-			(at 86.36 68.58 90)
+			(at 88.9 68.58 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5861,7 +5416,7 @@
 			)
 		)
 		(property "Material" ""
-			(at 86.36 68.58 90)
+			(at 88.9 68.58 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5872,7 +5427,7 @@
 			)
 		)
 		(property "RDC max. (mΩ)" ""
-			(at 86.36 68.58 90)
+			(at 88.9 68.58 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5883,7 +5438,7 @@
 			)
 		)
 		(property "VT (V (AC))" ""
-			(at 86.36 68.58 90)
+			(at 88.9 68.58 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5894,7 +5449,7 @@
 			)
 		)
 		(property "H (mm)" ""
-			(at 86.36 68.58 90)
+			(at 88.9 68.58 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5905,7 +5460,7 @@
 			)
 		)
 		(property "L (mm)" ""
-			(at 86.36 68.58 90)
+			(at 88.9 68.58 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5916,7 +5471,7 @@
 			)
 		)
 		(property "VR (V (AC))" ""
-			(at 86.36 68.58 90)
+			(at 88.9 68.58 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5927,7 +5482,7 @@
 			)
 		)
 		(property "W (mm)" ""
-			(at 86.36 68.58 90)
+			(at 88.9 68.58 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5938,7 +5493,7 @@
 			)
 		)
 		(property "manufacturer_part_number" " RC0603FR-071M5L "
-			(at 86.36 68.58 90)
+			(at 88.9 68.58 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6179,7 +5734,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 86.36 76.2 90)
+		(at 88.9 76.2 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6189,7 +5744,7 @@
 		(dnp no)
 		(uuid "f07860a3-2efa-455a-a25e-47cd129110b4")
 		(property "Reference" "R49"
-			(at 86.36 73.66 90)
+			(at 88.9 73.66 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6199,7 +5754,7 @@
 			)
 		)
 		(property "Value" "220k"
-			(at 89.154 78.74 90)
+			(at 88.9 78.74 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6209,7 +5764,7 @@
 			)
 		)
 		(property "Footprint" "Library:Resistor_SMD__R_0603_1608Metric_4dbcf6f13a"
-			(at 86.36 77.978 90)
+			(at 88.9 77.978 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6220,7 +5775,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 86.36 76.2 0)
+			(at 88.9 76.2 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6231,7 +5786,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 86.36 76.2 0)
+			(at 88.9 76.2 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6242,7 +5797,7 @@
 			)
 		)
 		(property "Arrow Part Number" ""
-			(at 86.36 76.2 90)
+			(at 88.9 76.2 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6253,7 +5808,7 @@
 			)
 		)
 		(property "Arrow Price/Stock" ""
-			(at 86.36 76.2 90)
+			(at 88.9 76.2 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6264,7 +5819,7 @@
 			)
 		)
 		(property "Field10" ""
-			(at 86.36 76.2 90)
+			(at 88.9 76.2 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6275,7 +5830,7 @@
 			)
 		)
 		(property "L (mH)" ""
-			(at 86.36 76.2 90)
+			(at 88.9 76.2 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6286,7 +5841,7 @@
 			)
 		)
 		(property "Material" ""
-			(at 86.36 76.2 90)
+			(at 88.9 76.2 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6297,7 +5852,7 @@
 			)
 		)
 		(property "RDC max. (mΩ)" ""
-			(at 86.36 76.2 90)
+			(at 88.9 76.2 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6308,7 +5863,7 @@
 			)
 		)
 		(property "VT (V (AC))" ""
-			(at 86.36 76.2 90)
+			(at 88.9 76.2 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6319,7 +5874,7 @@
 			)
 		)
 		(property "H (mm)" ""
-			(at 86.36 76.2 90)
+			(at 88.9 76.2 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6330,7 +5885,7 @@
 			)
 		)
 		(property "L (mm)" ""
-			(at 86.36 76.2 90)
+			(at 88.9 76.2 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6341,7 +5896,7 @@
 			)
 		)
 		(property "VR (V (AC))" ""
-			(at 86.36 76.2 90)
+			(at 88.9 76.2 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6352,7 +5907,7 @@
 			)
 		)
 		(property "W (mm)" ""
-			(at 86.36 76.2 90)
+			(at 88.9 76.2 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6363,7 +5918,7 @@
 			)
 		)
 		(property "manufacturer_part_number" "RC0603FR-07220KL"
-			(at 86.36 76.2 90)
+			(at 88.9 76.2 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)

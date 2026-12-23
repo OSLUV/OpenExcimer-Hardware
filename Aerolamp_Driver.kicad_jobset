@@ -350,7 +350,7 @@
       "description": "Components",
       "id": "f8e90597-2b2d-41cc-b679-a95ed3152f5b",
       "settings": {
-        "back_fp_property_popups": true,
+        "back_fp_property_popups": false,
         "background_color": "rgba(0, 0, 0, 0.000)",
         "black_and_white": true,
         "check_zones": false,
@@ -359,7 +359,7 @@
         "description": "",
         "drawing_sheet": "",
         "drill_shape": "full",
-        "front_fp_property_popups": true,
+        "front_fp_property_popups": false,
         "hide_dnp_footprints_on_fab_layers": false,
         "layers": [
           "In30.Cu",
@@ -398,7 +398,7 @@
         ],
         "mirror": false,
         "negative": false,
-        "output_filename": "Aerolamp_Powersupply_Comp.pdf",
+        "output_filename": "Aerolamp_Powersupply_Top.pdf",
         "pdf_gen_mode": "one-page-per-layer-one-file",
         "pdf_metadata": true,
         "plot_drawing_sheet": true,
@@ -419,7 +419,7 @@
       "description": "SMD",
       "id": "61f40e87-9d6c-4cdc-b07f-9808991017c1",
       "settings": {
-        "back_fp_property_popups": true,
+        "back_fp_property_popups": false,
         "background_color": "rgba(0, 0, 0, 0.000)",
         "black_and_white": true,
         "check_zones": false,
@@ -428,7 +428,7 @@
         "description": "",
         "drawing_sheet": "",
         "drill_shape": "full",
-        "front_fp_property_popups": true,
+        "front_fp_property_popups": false,
         "hide_dnp_footprints_on_fab_layers": false,
         "layers": [
           "In30.Cu",
@@ -466,7 +466,7 @@
         ],
         "mirror": true,
         "negative": false,
-        "output_filename": "/Aerolamp_Powersupply_SMD.pdf",
+        "output_filename": "/Aerolamp_Powersupply_Bottom.pdf",
         "pdf_gen_mode": "one-page-per-layer-one-file",
         "pdf_metadata": true,
         "plot_drawing_sheet": true,

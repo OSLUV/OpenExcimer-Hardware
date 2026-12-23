@@ -82,7 +82,7 @@
           ""
         ],
         [
-          "unconnected_items|192500000|114500000|F.Cu|4|7132f8cb-8742-4b7e-912f-7260a1284c71|486e4a9f-699b-460e-9735-d7592fb5fad9",
+          "unconnected_items|192500000|114500000|F.Cu|4|47c26849-5e1c-4af3-abad-04a00160752c|d7c39f5e-6d9c-4edc-8d02-cab40c5c659a",
           ""
         ]
       ],
@@ -620,7 +620,7 @@
       "gencad": "",
       "idf": "",
       "netlist": "",
-      "plot": "Aerolamp_Powersupply_Comp.pdf",
+      "plot": "/Aerolamp_Powersupply_Bottom.pdf",
       "pos_files": "Fertigungsdaten/",
       "specctra_dsn": "",
       "step": "OSLUV_ExcimerDriver_simplified.step",
@@ -1031,7 +1031,7 @@
         "uuid": "c6e900e0-9399-44f0-8089-9dd7b8ffe54c"
       }
     ],
-    "used_designators": "#PWR69,#PWR74,#PWR82,TP6-7",
+    "used_designators": "#PWR69,#PWR74,#PWR82,IC6,TP6-7",
     "variants": []
   },
   "sheets": [

@@ -208,7 +208,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://www.st.com/resource/en/datasheet/lm2901.pdf"
+			(property "Datasheet" "${KIPRJMOD}/Data_Sheets/lm2901_7e54b2582c.pdf"
 				(at 1.27 5.08 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -11101,7 +11101,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.st.com/resource/en/datasheet/lm2901.pdf"
+		(property "Datasheet" "${KIPRJMOD}/Data_Sheets/lm2901_7e54b2582c.pdf"
 			(at 71.12 147.32 0)
 			(hide yes)
 			(show_name no)
@@ -12277,7 +12277,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.st.com/resource/en/datasheet/lm2901.pdf"
+		(property "Datasheet" "${KIPRJMOD}/Data_Sheets/lm2901_7e54b2582c.pdf"
 			(at 241.3 39.37 0)
 			(hide yes)
 			(show_name no)
@@ -23763,7 +23763,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.st.com/resource/en/datasheet/lm2901.pdf"
+		(property "Datasheet" "${KIPRJMOD}/Data_Sheets/lm2901_7e54b2582c.pdf"
 			(at 71.12 147.32 0)
 			(hide yes)
 			(show_name no)
@@ -25545,7 +25545,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.st.com/resource/en/datasheet/lm2901.pdf"
+		(property "Datasheet" "${KIPRJMOD}/Data_Sheets/lm2901_7e54b2582c.pdf"
 			(at 261.62 63.5 0)
 			(hide yes)
 			(show_name no)
@@ -26519,7 +26519,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.st.com/resource/en/datasheet/lm2901.pdf"
+		(property "Datasheet" "${KIPRJMOD}/Data_Sheets/lm2901_7e54b2582c.pdf"
 			(at 49.53 58.42 0)
 			(hide yes)
 			(show_name no)
